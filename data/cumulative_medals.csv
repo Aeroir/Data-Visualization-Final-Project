@@ -1,0 +1,1644 @@
+lineage,year,city,noc,country,medals_this_games,golds_this_games,cumulative,rank,rank_this_games
+as_competed,1896,Athina,AUS,Australia,3,2,3,9,9
+as_competed,1896,Athina,AUT,Austria,5,2,5,8,8
+as_competed,1896,Athina,BEL,Belgium,0,0,0,11,11
+as_competed,1896,Athina,BOH,Bohemia,0,0,0,11,11
+as_competed,1896,Athina,CAN,Canada,0,0,0,11,11
+as_competed,1896,Athina,CHN,China,0,0,0,11,11
+as_competed,1896,Athina,CUB,Cuba,0,0,0,11,11
+as_competed,1896,Athina,DEN,Denmark,6,1,6,6,6
+as_competed,1896,Athina,FIN,Finland,0,0,0,11,11
+as_competed,1896,Athina,FRA,France,11,5,11,4,4
+as_competed,1896,Athina,FRG,West Germany,0,0,0,11,11
+as_competed,1896,Athina,GBR,Great Britain,9,3,9,5,5
+as_competed,1896,Athina,GDR,East Germany,0,0,0,11,11
+as_competed,1896,Athina,GER,Germany,14,7,14,3,3
+as_competed,1896,Athina,GRE,Greece,44,10,44,1,1
+as_competed,1896,Athina,HUN,Hungary,6,2,6,6,6
+as_competed,1896,Athina,ITA,Italy,0,0,0,11,11
+as_competed,1896,Athina,JPN,Japan,0,0,0,11,11
+as_competed,1896,Athina,NED,Netherlands,0,0,0,11,11
+as_competed,1896,Athina,NOR,Norway,0,0,0,11,11
+as_competed,1896,Athina,POL,Poland,0,0,0,11,11
+as_competed,1896,Athina,ROU,Romania,0,0,0,11,11
+as_competed,1896,Athina,RUS,Russia,0,0,0,11,11
+as_competed,1896,Athina,SUI,Switzerland,3,1,3,9,9
+as_competed,1896,Athina,SWE,Sweden,0,0,0,11,11
+as_competed,1896,Athina,URS,Soviet Union,0,0,0,11,11
+as_competed,1896,Athina,USA,United States,19,11,19,2,2
+as_competed,1900,Paris,AUS,Australia,6,3,9,11,9
+as_competed,1900,Paris,AUT,Austria,6,0,11,9,9
+as_competed,1900,Paris,BEL,Belgium,18,6,18,6,4
+as_competed,1900,Paris,BOH,Bohemia,3,0,3,15,14
+as_competed,1900,Paris,CAN,Canada,2,1,2,16,15
+as_competed,1900,Paris,CHN,China,0,0,0,26,25
+as_competed,1900,Paris,CUB,Cuba,2,1,2,16,15
+as_competed,1900,Paris,DEN,Denmark,7,2,13,7,7
+as_competed,1900,Paris,FIN,Finland,0,0,0,26,25
+as_competed,1900,Paris,FRA,France,102,28,113,1,1
+as_competed,1900,Paris,FRG,West Germany,0,0,0,26,25
+as_competed,1900,Paris,GBR,Great Britain,42,19,51,3,3
+as_competed,1900,Paris,GDR,East Germany,0,0,0,26,25
+as_competed,1900,Paris,GER,Germany,8,4,22,5,6
+as_competed,1900,Paris,GRE,Greece,0,0,44,4,25
+as_competed,1900,Paris,HUN,Hungary,5,1,11,9,11
+as_competed,1900,Paris,ITA,Italy,5,3,5,13,11
+as_competed,1900,Paris,JPN,Japan,0,0,0,26,25
+as_competed,1900,Paris,NED,Netherlands,7,1,7,12,7
+as_competed,1900,Paris,NOR,Norway,5,0,5,13,11
+as_competed,1900,Paris,POL,Poland,0,0,0,26,25
+as_competed,1900,Paris,ROU,Romania,0,0,0,26,25
+as_competed,1900,Paris,RUS,Russia,0,0,0,26,25
+as_competed,1900,Paris,SUI,Switzerland,9,6,12,8,5
+as_competed,1900,Paris,SWE,Sweden,2,1,2,16,15
+as_competed,1900,Paris,URS,Soviet Union,0,0,0,26,25
+as_competed,1900,Paris,USA,United States,54,21,73,2,2
+as_competed,1904,St. Louis,AUS,Australia,4,0,13,10,4
+as_competed,1904,St. Louis,AUT,Austria,4,2,15,7,4
+as_competed,1904,St. Louis,BEL,Belgium,0,0,18,6,13
+as_competed,1904,St. Louis,BOH,Bohemia,0,0,3,17,13
+as_competed,1904,St. Louis,CAN,Canada,6,4,8,12,3
+as_competed,1904,St. Louis,CHN,China,0,0,0,26,13
+as_competed,1904,St. Louis,CUB,Cuba,4,4,6,15,4
+as_competed,1904,St. Louis,DEN,Denmark,0,0,13,10,13
+as_competed,1904,St. Louis,FIN,Finland,0,0,0,26,13
+as_competed,1904,St. Louis,FRA,France,2,0,115,2,9
+as_competed,1904,St. Louis,FRG,West Germany,0,0,0,26,13
+as_competed,1904,St. Louis,GBR,Great Britain,2,1,53,3,9
+as_competed,1904,St. Louis,GDR,East Germany,0,0,0,26,13
+as_competed,1904,St. Louis,GER,Germany,16,4,38,5,2
+as_competed,1904,St. Louis,GRE,Greece,2,1,46,4,9
+as_competed,1904,St. Louis,HUN,Hungary,4,2,15,7,4
+as_competed,1904,St. Louis,ITA,Italy,0,0,5,16,13
+as_competed,1904,St. Louis,JPN,Japan,0,0,0,26,13
+as_competed,1904,St. Louis,NED,Netherlands,0,0,7,13,13
+as_competed,1904,St. Louis,NOR,Norway,2,2,7,13,9
+as_competed,1904,St. Louis,POL,Poland,0,0,0,26,13
+as_competed,1904,St. Louis,ROU,Romania,0,0,0,26,13
+as_competed,1904,St. Louis,RUS,Russia,0,0,0,26,13
+as_competed,1904,St. Louis,SUI,Switzerland,3,1,15,7,8
+as_competed,1904,St. Louis,SWE,Sweden,0,0,2,18,13
+as_competed,1904,St. Louis,URS,Soviet Union,0,0,0,26,13
+as_competed,1904,St. Louis,USA,United States,230,76,303,1,1
+as_competed,1906,Athina,AUS,Australia,3,0,16,12,14
+as_competed,1906,Athina,AUT,Austria,9,3,24,8,9
+as_competed,1906,Athina,BEL,Belgium,7,2,25,6,11
+as_competed,1906,Athina,BOH,Bohemia,2,0,5,18,16
+as_competed,1906,Athina,CAN,Canada,2,1,10,14,16
+as_competed,1906,Athina,CHN,China,0,0,0,27,19
+as_competed,1906,Athina,CUB,Cuba,0,0,6,17,19
+as_competed,1906,Athina,DEN,Denmark,6,3,19,11,12
+as_competed,1906,Athina,FIN,Finland,4,2,4,19,13
+as_competed,1906,Athina,FRA,France,41,15,156,2,1
+as_competed,1906,Athina,FRG,West Germany,0,0,0,27,19
+as_competed,1906,Athina,GBR,Great Britain,25,8,78,4,3
+as_competed,1906,Athina,GDR,East Germany,0,0,0,27,19
+as_competed,1906,Athina,GER,Germany,14,4,52,5,6
+as_competed,1906,Athina,GRE,Greece,35,8,81,3,2
+as_competed,1906,Athina,HUN,Hungary,10,2,25,6,8
+as_competed,1906,Athina,ITA,Italy,16,7,21,10,5
+as_competed,1906,Athina,JPN,Japan,0,0,0,27,19
+as_competed,1906,Athina,NED,Netherlands,3,0,10,14,14
+as_competed,1906,Athina,NOR,Norway,2,1,9,16,16
+as_competed,1906,Athina,POL,Poland,0,0,0,27,19
+as_competed,1906,Athina,ROU,Romania,0,0,0,27,19
+as_competed,1906,Athina,RUS,Russia,0,0,0,27,19
+as_competed,1906,Athina,SUI,Switzerland,8,4,23,9,10
+as_competed,1906,Athina,SWE,Sweden,14,2,16,12,6
+as_competed,1906,Athina,URS,Soviet Union,0,0,0,27,19
+as_competed,1906,Athina,USA,United States,23,12,326,1,4
+as_competed,1908,London,AUS,Australia,0,0,16,15,20
+as_competed,1908,London,AUT,Austria,1,0,25,10,19
+as_competed,1908,London,BEL,Belgium,8,1,33,8,8
+as_competed,1908,London,BOH,Bohemia,2,0,7,18,16
+as_competed,1908,London,CAN,Canada,16,3,26,9,5
+as_competed,1908,London,CHN,China,0,0,0,30,20
+as_competed,1908,London,CUB,Cuba,0,0,6,19,20
+as_competed,1908,London,DEN,Denmark,5,0,24,12,10
+as_competed,1908,London,FIN,Finland,5,1,9,17,10
+as_competed,1908,London,FRA,France,19,5,175,3,4
+as_competed,1908,London,FRG,West Germany,0,0,0,30,20
+as_competed,1908,London,GBR,Great Britain,143,56,221,2,1
+as_competed,1908,London,GDR,East Germany,0,0,0,30,20
+as_competed,1908,London,GER,Germany,13,3,65,5,6
+as_competed,1908,London,GRE,Greece,4,0,85,4,13
+as_competed,1908,London,HUN,Hungary,9,3,34,7,7
+as_competed,1908,London,ITA,Italy,4,2,25,10,13
+as_competed,1908,London,JPN,Japan,0,0,0,30,20
+as_competed,1908,London,NED,Netherlands,2,0,12,16,16
+as_competed,1908,London,NOR,Norway,8,2,17,14,8
+as_competed,1908,London,POL,Poland,0,0,0,30,20
+as_competed,1908,London,ROU,Romania,0,0,0,30,20
+as_competed,1908,London,RUS,Russia,3,1,3,21,15
+as_competed,1908,London,SUI,Switzerland,0,0,23,13,20
+as_competed,1908,London,SWE,Sweden,25,8,41,6,3
+as_competed,1908,London,URS,Soviet Union,0,0,0,30,20
+as_competed,1908,London,USA,United States,46,22,372,1,2
+as_competed,1912,Stockholm,AUS,Australia,0,0,16,16,19
+as_competed,1912,Stockholm,AUT,Austria,4,0,29,13,16
+as_competed,1912,Stockholm,BEL,Belgium,6,2,39,8,12
+as_competed,1912,Stockholm,BOH,Bohemia,0,0,7,21,19
+as_competed,1912,Stockholm,CAN,Canada,8,3,34,11,9
+as_competed,1912,Stockholm,CHN,China,0,0,0,30,19
+as_competed,1912,Stockholm,CUB,Cuba,0,0,6,22,19
+as_competed,1912,Stockholm,DEN,Denmark,12,1,36,9,7
+as_competed,1912,Stockholm,FIN,Finland,26,9,35,10,4
+as_competed,1912,Stockholm,FRA,France,14,7,189,3,6
+as_competed,1912,Stockholm,FRG,West Germany,0,0,0,30,19
+as_competed,1912,Stockholm,GBR,Great Britain,41,10,262,2,3
+as_competed,1912,Stockholm,GDR,East Germany,0,0,0,30,19
+as_competed,1912,Stockholm,GER,Germany,25,5,90,5,5
+as_competed,1912,Stockholm,GRE,Greece,2,1,87,6,18
+as_competed,1912,Stockholm,HUN,Hungary,8,3,42,7,9
+as_competed,1912,Stockholm,ITA,Italy,6,3,31,12,12
+as_competed,1912,Stockholm,JPN,Japan,0,0,0,30,19
+as_competed,1912,Stockholm,NED,Netherlands,3,0,15,17,17
+as_competed,1912,Stockholm,NOR,Norway,10,4,27,14,8
+as_competed,1912,Stockholm,POL,Poland,0,0,0,30,19
+as_competed,1912,Stockholm,ROU,Romania,0,0,0,30,19
+as_competed,1912,Stockholm,RUS,Russia,5,0,8,19,15
+as_competed,1912,Stockholm,SUI,Switzerland,0,0,23,15,19
+as_competed,1912,Stockholm,SWE,Sweden,65,24,106,4,1
+as_competed,1912,Stockholm,URS,Soviet Union,0,0,0,30,19
+as_competed,1912,Stockholm,USA,United States,62,25,434,1,2
+as_competed,1920,Antwerpen,AUS,Australia,3,0,19,17,14
+as_competed,1920,Antwerpen,AUT,Austria,0,0,29,15,23
+as_competed,1920,Antwerpen,BEL,Belgium,36,14,75,7,5
+as_competed,1920,Antwerpen,BOH,Bohemia,0,0,7,21,23
+as_competed,1920,Antwerpen,CAN,Canada,9,3,43,12,13
+as_competed,1920,Antwerpen,CHN,China,0,0,0,34,23
+as_competed,1920,Antwerpen,CUB,Cuba,0,0,6,22,23
+as_competed,1920,Antwerpen,DEN,Denmark,13,3,49,11,9
+as_competed,1920,Antwerpen,FIN,Finland,34,15,69,8,6
+as_competed,1920,Antwerpen,FRA,France,41,9,230,3,4
+as_competed,1920,Antwerpen,FRG,West Germany,0,0,0,34,23
+as_competed,1920,Antwerpen,GBR,Great Britain,42,14,304,2,3
+as_competed,1920,Antwerpen,GDR,East Germany,0,0,0,34,23
+as_competed,1920,Antwerpen,GER,Germany,0,0,90,5,23
+as_competed,1920,Antwerpen,GRE,Greece,1,0,88,6,20
+as_competed,1920,Antwerpen,HUN,Hungary,0,0,42,13,23
+as_competed,1920,Antwerpen,ITA,Italy,23,13,54,10,8
+as_competed,1920,Antwerpen,JPN,Japan,2,0,2,26,17
+as_competed,1920,Antwerpen,NED,Netherlands,11,4,26,16,10
+as_competed,1920,Antwerpen,NOR,Norway,28,10,55,9,7
+as_competed,1920,Antwerpen,POL,Poland,0,0,0,34,23
+as_competed,1920,Antwerpen,ROU,Romania,0,0,0,34,23
+as_competed,1920,Antwerpen,RUS,Russia,0,0,8,20,23
+as_competed,1920,Antwerpen,SUI,Switzerland,11,2,34,14,10
+as_competed,1920,Antwerpen,SWE,Sweden,64,19,170,4,2
+as_competed,1920,Antwerpen,URS,Soviet Union,0,0,0,34,23
+as_competed,1920,Antwerpen,USA,United States,95,41,529,1,1
+as_competed,1924,Paris,AUS,Australia,6,3,25,17,14
+as_competed,1924,Paris,AUT,Austria,4,0,33,16,17
+as_competed,1924,Paris,BEL,Belgium,13,3,88,7,8
+as_competed,1924,Paris,BOH,Bohemia,0,0,7,23,28
+as_competed,1924,Paris,CAN,Canada,4,0,47,14,17
+as_competed,1924,Paris,CHN,China,0,0,0,40,28
+as_competed,1924,Paris,CUB,Cuba,0,0,6,24,28
+as_competed,1924,Paris,DEN,Denmark,9,2,58,12,12
+as_competed,1924,Paris,FIN,Finland,37,14,106,5,2
+as_competed,1924,Paris,FRA,France,37,13,267,3,2
+as_competed,1924,Paris,FRG,West Germany,0,0,0,40,28
+as_competed,1924,Paris,GBR,Great Britain,34,9,338,2,4
+as_competed,1924,Paris,GDR,East Germany,0,0,0,40,28
+as_competed,1924,Paris,GER,Germany,0,0,90,6,28
+as_competed,1924,Paris,GRE,Greece,0,0,88,7,28
+as_competed,1924,Paris,HUN,Hungary,9,2,51,13,12
+as_competed,1924,Paris,ITA,Italy,16,8,70,9,7
+as_competed,1924,Paris,JPN,Japan,1,0,3,26,22
+as_competed,1924,Paris,NED,Netherlands,10,4,36,15,9
+as_competed,1924,Paris,NOR,Norway,10,5,65,10,9
+as_competed,1924,Paris,POL,Poland,2,0,2,30,20
+as_competed,1924,Paris,ROU,Romania,1,0,1,35,22
+as_competed,1924,Paris,RUS,Russia,0,0,8,22,28
+as_competed,1924,Paris,SUI,Switzerland,25,7,59,11,6
+as_competed,1924,Paris,SWE,Sweden,29,4,199,4,5
+as_competed,1924,Paris,URS,Soviet Union,0,0,0,40,28
+as_competed,1924,Paris,USA,United States,99,45,628,1,1
+as_competed,1928,Amsterdam,AUS,Australia,4,1,29,17,19
+as_competed,1928,Amsterdam,AUT,Austria,3,2,36,16,22
+as_competed,1928,Amsterdam,BEL,Belgium,3,0,91,7,22
+as_competed,1928,Amsterdam,BOH,Bohemia,0,0,7,25,34
+as_competed,1928,Amsterdam,CAN,Canada,15,4,62,13,9
+as_competed,1928,Amsterdam,CHN,China,0,0,0,44,34
+as_competed,1928,Amsterdam,CUB,Cuba,0,0,6,28,34
+as_competed,1928,Amsterdam,DEN,Denmark,6,3,64,12,14
+as_competed,1928,Amsterdam,FIN,Finland,25,8,131,5,3
+as_competed,1928,Amsterdam,FRA,France,21,6,288,3,5
+as_competed,1928,Amsterdam,FRG,West Germany,0,0,0,44,34
+as_competed,1928,Amsterdam,GBR,Great Britain,20,3,358,2,6
+as_competed,1928,Amsterdam,GDR,East Germany,0,0,0,44,34
+as_competed,1928,Amsterdam,GER,Germany,31,10,121,6,2
+as_competed,1928,Amsterdam,GRE,Greece,0,0,88,9,34
+as_competed,1928,Amsterdam,HUN,Hungary,9,4,60,14,11
+as_competed,1928,Amsterdam,ITA,Italy,19,7,89,8,7
+as_competed,1928,Amsterdam,JPN,Japan,5,2,8,23,15
+as_competed,1928,Amsterdam,NED,Netherlands,19,6,55,15,7
+as_competed,1928,Amsterdam,NOR,Norway,4,1,69,11,19
+as_competed,1928,Amsterdam,POL,Poland,5,1,7,25,15
+as_competed,1928,Amsterdam,ROU,Romania,0,0,1,38,34
+as_competed,1928,Amsterdam,RUS,Russia,0,0,8,23,34
+as_competed,1928,Amsterdam,SUI,Switzerland,15,7,74,10,9
+as_competed,1928,Amsterdam,SWE,Sweden,25,7,224,4,3
+as_competed,1928,Amsterdam,URS,Soviet Union,0,0,0,44,34
+as_competed,1928,Amsterdam,USA,United States,56,22,684,1,1
+as_competed,1932,Los Angeles,AUS,Australia,5,3,34,17,14
+as_competed,1932,Los Angeles,AUT,Austria,5,1,41,16,14
+as_competed,1932,Los Angeles,BEL,Belgium,0,0,91,8,28
+as_competed,1932,Los Angeles,BOH,Bohemia,0,0,7,26,28
+as_competed,1932,Los Angeles,CAN,Canada,15,2,77,10,9
+as_competed,1932,Los Angeles,CHN,China,0,0,0,45,28
+as_competed,1932,Los Angeles,CUB,Cuba,0,0,6,28,28
+as_competed,1932,Los Angeles,DEN,Denmark,6,0,70,13,13
+as_competed,1932,Los Angeles,FIN,Finland,25,5,156,5,3
+as_competed,1932,Los Angeles,FRA,France,19,10,307,3,6
+as_competed,1932,Los Angeles,FRG,West Germany,0,0,0,45,28
+as_competed,1932,Los Angeles,GBR,Great Britain,16,4,374,2,8
+as_competed,1932,Los Angeles,GDR,East Germany,0,0,0,45,28
+as_competed,1932,Los Angeles,GER,Germany,21,4,142,6,5
+as_competed,1932,Los Angeles,GRE,Greece,0,0,88,9,28
+as_competed,1932,Los Angeles,HUN,Hungary,15,6,75,11,9
+as_competed,1932,Los Angeles,ITA,Italy,36,12,125,7,2
+as_competed,1932,Los Angeles,JPN,Japan,18,7,26,19,7
+as_competed,1932,Los Angeles,NED,Netherlands,7,2,62,15,11
+as_competed,1932,Los Angeles,NOR,Norway,0,0,69,14,28
+as_competed,1932,Los Angeles,POL,Poland,7,2,14,22,11
+as_competed,1932,Los Angeles,ROU,Romania,0,0,1,41,28
+as_competed,1932,Los Angeles,RUS,Russia,0,0,8,25,28
+as_competed,1932,Los Angeles,SUI,Switzerland,1,0,75,11,22
+as_competed,1932,Los Angeles,SWE,Sweden,23,9,247,4,4
+as_competed,1932,Los Angeles,URS,Soviet Union,0,0,0,45,28
+as_competed,1932,Los Angeles,USA,United States,103,41,787,1,1
+as_competed,1936,Berlin,AUS,Australia,1,0,35,18,25
+as_competed,1936,Berlin,AUT,Austria,13,4,54,16,12
+as_competed,1936,Berlin,BEL,Belgium,2,0,93,8,22
+as_competed,1936,Berlin,BOH,Bohemia,0,0,7,28,33
+as_competed,1936,Berlin,CAN,Canada,9,1,86,12,13
+as_competed,1936,Berlin,CHN,China,0,0,0,46,33
+as_competed,1936,Berlin,CUB,Cuba,0,0,6,29,33
+as_competed,1936,Berlin,DEN,Denmark,5,0,75,14,19
+as_competed,1936,Berlin,FIN,Finland,19,7,175,6,5
+as_competed,1936,Berlin,FRA,France,19,7,326,3,5
+as_competed,1936,Berlin,FRG,West Germany,0,0,0,46,33
+as_competed,1936,Berlin,GBR,Great Britain,14,4,388,2,11
+as_competed,1936,Berlin,GDR,East Germany,0,0,0,46,33
+as_competed,1936,Berlin,GER,Germany,89,33,231,5,1
+as_competed,1936,Berlin,GRE,Greece,0,0,88,11,33
+as_competed,1936,Berlin,HUN,Hungary,16,10,91,10,10
+as_competed,1936,Berlin,ITA,Italy,22,8,147,7,3
+as_competed,1936,Berlin,JPN,Japan,18,6,44,17,7
+as_competed,1936,Berlin,NED,Netherlands,17,6,79,13,8
+as_competed,1936,Berlin,NOR,Norway,6,1,75,14,17
+as_competed,1936,Berlin,POL,Poland,6,0,20,23,17
+as_competed,1936,Berlin,ROU,Romania,1,0,2,41,25
+as_competed,1936,Berlin,RUS,Russia,0,0,8,26,33
+as_competed,1936,Berlin,SUI,Switzerland,17,3,92,9,8
+as_competed,1936,Berlin,SWE,Sweden,20,6,267,4,4
+as_competed,1936,Berlin,URS,Soviet Union,0,0,0,46,33
+as_competed,1936,Berlin,USA,United States,56,24,843,1,2
+as_competed,1948,London,AUS,Australia,13,2,48,17,11
+as_competed,1948,London,AUT,Austria,4,1,58,16,19
+as_competed,1948,London,BEL,Belgium,7,2,100,10,14
+as_competed,1948,London,BOH,Bohemia,0,0,7,30,38
+as_competed,1948,London,CAN,Canada,3,0,89,13,21
+as_competed,1948,London,CHN,China,0,0,0,54,38
+as_competed,1948,London,CUB,Cuba,1,0,7,30,28
+as_competed,1948,London,DEN,Denmark,20,5,95,11,7
+as_competed,1948,London,FIN,Finland,18,6,193,6,9
+as_competed,1948,London,FRA,France,29,10,355,3,3
+as_competed,1948,London,FRG,West Germany,0,0,0,54,38
+as_competed,1948,London,GBR,Great Britain,23,3,411,2,6
+as_competed,1948,London,GDR,East Germany,0,0,0,54,38
+as_competed,1948,London,GER,Germany,0,0,231,5,38
+as_competed,1948,London,GRE,Greece,0,0,88,14,38
+as_competed,1948,London,HUN,Hungary,26,10,117,8,5
+as_competed,1948,London,ITA,Italy,27,8,174,7,4
+as_competed,1948,London,JPN,Japan,0,0,44,18,38
+as_competed,1948,London,NED,Netherlands,16,5,95,11,10
+as_competed,1948,London,NOR,Norway,7,1,82,15,14
+as_competed,1948,London,POL,Poland,1,0,21,22,28
+as_competed,1948,London,ROU,Romania,0,0,2,43,38
+as_competed,1948,London,RUS,Russia,0,0,8,29,38
+as_competed,1948,London,SUI,Switzerland,19,5,111,9,8
+as_competed,1948,London,SWE,Sweden,44,16,311,4,2
+as_competed,1948,London,URS,Soviet Union,0,0,0,54,38
+as_competed,1948,London,USA,United States,84,38,927,1,1
+as_competed,1952,Helsinki,AUS,Australia,11,6,59,18,11
+as_competed,1952,Helsinki,AUT,Austria,2,0,60,17,29
+as_competed,1952,Helsinki,BEL,Belgium,4,2,104,10,21
+as_competed,1952,Helsinki,BOH,Bohemia,0,0,7,35,44
+as_competed,1952,Helsinki,CAN,Canada,3,1,92,13,24
+as_competed,1952,Helsinki,CHN,China,0,0,0,58,44
+as_competed,1952,Helsinki,CUB,Cuba,0,0,7,35,44
+as_competed,1952,Helsinki,DEN,Denmark,6,2,101,11,16
+as_competed,1952,Helsinki,FIN,Finland,22,6,215,6,6
+as_competed,1952,Helsinki,FRA,France,18,6,373,3,8
+as_competed,1952,Helsinki,FRG,West Germany,0,0,0,58,44
+as_competed,1952,Helsinki,GBR,Great Britain,11,1,422,2,11
+as_competed,1952,Helsinki,GDR,East Germany,0,0,0,58,44
+as_competed,1952,Helsinki,GER,Germany,24,0,255,5,5
+as_competed,1952,Helsinki,GRE,Greece,0,0,88,14,44
+as_competed,1952,Helsinki,HUN,Hungary,42,16,159,8,3
+as_competed,1952,Helsinki,ITA,Italy,21,8,195,7,7
+as_competed,1952,Helsinki,JPN,Japan,8,1,52,20,14
+as_competed,1952,Helsinki,NED,Netherlands,5,0,100,12,17
+as_competed,1952,Helsinki,NOR,Norway,5,3,87,15,17
+as_competed,1952,Helsinki,POL,Poland,4,1,25,23,21
+as_competed,1952,Helsinki,ROU,Romania,4,1,6,40,21
+as_competed,1952,Helsinki,RUS,Russia,0,0,8,31,44
+as_competed,1952,Helsinki,SUI,Switzerland,14,2,125,9,9
+as_competed,1952,Helsinki,SWE,Sweden,35,12,346,4,4
+as_competed,1952,Helsinki,URS,Soviet Union,70,22,70,16,2
+as_competed,1952,Helsinki,USA,United States,76,40,1003,1,1
+as_competed,1956,Melbourne,AUS,Australia,35,13,94,15,3
+as_competed,1956,Melbourne,AUT,Austria,2,0,62,20,25
+as_competed,1956,Melbourne,BEL,Belgium,2,0,106,11,25
+as_competed,1956,Melbourne,BOH,Bohemia,0,0,7,39,39
+as_competed,1956,Melbourne,CAN,Canada,6,2,98,14,15
+as_competed,1956,Melbourne,CHN,China,0,0,0,61,39
+as_competed,1956,Melbourne,CUB,Cuba,0,0,7,39,39
+as_competed,1956,Melbourne,DEN,Denmark,4,1,105,12,20
+as_competed,1956,Melbourne,FIN,Finland,15,3,230,6,10
+as_competed,1956,Melbourne,FRA,France,14,4,387,3,11
+as_competed,1956,Melbourne,FRG,West Germany,0,0,0,61,39
+as_competed,1956,Melbourne,GBR,Great Britain,24,6,446,2,7
+as_competed,1956,Melbourne,GDR,East Germany,0,0,0,61,39
+as_competed,1956,Melbourne,GER,Germany,26,6,281,5,4
+as_competed,1956,Melbourne,GRE,Greece,1,0,89,17,31
+as_competed,1956,Melbourne,HUN,Hungary,26,9,185,8,4
+as_competed,1956,Melbourne,ITA,Italy,25,8,220,7,6
+as_competed,1956,Melbourne,JPN,Japan,17,4,69,18,9
+as_competed,1956,Melbourne,NED,Netherlands,0,0,100,13,39
+as_competed,1956,Melbourne,NOR,Norway,3,1,90,16,23
+as_competed,1956,Melbourne,POL,Poland,9,1,34,23,13
+as_competed,1956,Melbourne,ROU,Romania,13,5,19,26,12
+as_competed,1956,Melbourne,RUS,Russia,0,0,8,35,39
+as_competed,1956,Melbourne,SUI,Switzerland,1,0,126,10,31
+as_competed,1956,Melbourne,SWE,Sweden,19,8,365,4,8
+as_competed,1956,Melbourne,URS,Soviet Union,98,37,168,9,1
+as_competed,1956,Melbourne,USA,United States,74,32,1077,1,2
+as_competed,1960,Roma,AUS,Australia,22,8,116,11,5
+as_competed,1960,Roma,AUT,Austria,2,1,64,20,24
+as_competed,1960,Roma,BEL,Belgium,4,0,110,13,19
+as_competed,1960,Roma,BOH,Bohemia,0,0,7,41,45
+as_competed,1960,Roma,CAN,Canada,1,0,99,15,31
+as_competed,1960,Roma,CHN,China,0,0,0,69,45
+as_competed,1960,Roma,CUB,Cuba,0,0,7,41,45
+as_competed,1960,Roma,DEN,Denmark,6,2,111,12,14
+as_competed,1960,Roma,FIN,Finland,5,1,235,8,17
+as_competed,1960,Roma,FRA,France,5,0,392,3,17
+as_competed,1960,Roma,FRG,West Germany,0,0,0,69,45
+as_competed,1960,Roma,GBR,Great Britain,20,2,466,2,8
+as_competed,1960,Roma,GDR,East Germany,0,0,0,69,45
+as_competed,1960,Roma,GER,Germany,42,12,323,5,3
+as_competed,1960,Roma,GRE,Greece,1,1,90,17,31
+as_competed,1960,Roma,HUN,Hungary,21,6,206,9,6
+as_competed,1960,Roma,ITA,Italy,36,13,256,7,4
+as_competed,1960,Roma,JPN,Japan,18,4,87,18,9
+as_competed,1960,Roma,NED,Netherlands,3,0,103,14,21
+as_competed,1960,Roma,NOR,Norway,1,1,91,16,31
+as_competed,1960,Roma,POL,Poland,21,4,55,21,6
+as_competed,1960,Roma,ROU,Romania,10,3,29,25,10
+as_competed,1960,Roma,RUS,Russia,0,0,8,37,45
+as_competed,1960,Roma,SUI,Switzerland,6,0,132,10,14
+as_competed,1960,Roma,SWE,Sweden,6,1,371,4,14
+as_competed,1960,Roma,URS,Soviet Union,103,43,271,6,1
+as_competed,1960,Roma,USA,United States,71,34,1148,1,2
+as_competed,1964,Tokyo,AUS,Australia,18,6,134,11,8
+as_competed,1964,Tokyo,AUT,Austria,0,0,64,21,42
+as_competed,1964,Tokyo,BEL,Belgium,3,2,113,14,23
+as_competed,1964,Tokyo,BOH,Bohemia,0,0,7,43,42
+as_competed,1964,Tokyo,CAN,Canada,4,1,103,16,21
+as_competed,1964,Tokyo,CHN,China,0,0,0,72,42
+as_competed,1964,Tokyo,CUB,Cuba,1,0,8,39,28
+as_competed,1964,Tokyo,DEN,Denmark,6,2,117,12,16
+as_competed,1964,Tokyo,FIN,Finland,5,3,240,8,18
+as_competed,1964,Tokyo,FRA,France,15,1,407,3,10
+as_competed,1964,Tokyo,FRG,West Germany,0,0,0,72,42
+as_competed,1964,Tokyo,GBR,Great Britain,18,4,484,2,8
+as_competed,1964,Tokyo,GDR,East Germany,0,0,0,72,42
+as_competed,1964,Tokyo,GER,Germany,50,10,373,5,3
+as_competed,1964,Tokyo,GRE,Greece,0,0,90,18,42
+as_competed,1964,Tokyo,HUN,Hungary,22,10,228,9,7
+as_competed,1964,Tokyo,ITA,Italy,27,10,283,7,5
+as_competed,1964,Tokyo,JPN,Japan,29,16,116,13,4
+as_competed,1964,Tokyo,NED,Netherlands,10,2,113,14,13
+as_competed,1964,Tokyo,NOR,Norway,0,0,91,17,42
+as_competed,1964,Tokyo,POL,Poland,23,7,78,20,6
+as_competed,1964,Tokyo,ROU,Romania,12,2,41,23,12
+as_competed,1964,Tokyo,RUS,Russia,0,0,8,39,42
+as_competed,1964,Tokyo,SUI,Switzerland,4,1,136,10,21
+as_competed,1964,Tokyo,SWE,Sweden,8,2,379,4,15
+as_competed,1964,Tokyo,URS,Soviet Union,93,30,364,6,1
+as_competed,1964,Tokyo,USA,United States,90,36,1238,1,2
+as_competed,1968,Mexico City,AUS,Australia,17,5,151,10,8
+as_competed,1968,Mexico City,AUT,Austria,4,0,68,21,23
+as_competed,1968,Mexico City,BEL,Belgium,2,0,115,15,30
+as_competed,1968,Mexico City,BOH,Bohemia,0,0,7,46,45
+as_competed,1968,Mexico City,CAN,Canada,5,1,108,16,20
+as_competed,1968,Mexico City,CHN,China,0,0,0,77,45
+as_competed,1968,Mexico City,CUB,Cuba,4,0,12,36,23
+as_competed,1968,Mexico City,DEN,Denmark,8,1,125,13,17
+as_competed,1968,Mexico City,FIN,Finland,4,1,244,9,23
+as_competed,1968,Mexico City,FRA,France,15,7,422,4,10
+as_competed,1968,Mexico City,FRG,West Germany,26,5,26,28,4
+as_competed,1968,Mexico City,GBR,Great Britain,13,5,497,2,12
+as_competed,1968,Mexico City,GDR,East Germany,25,9,25,29,5
+as_competed,1968,Mexico City,GER,Germany,0,0,373,6,45
+as_competed,1968,Mexico City,GRE,Greece,1,0,91,20,38
+as_competed,1968,Mexico City,HUN,Hungary,32,10,260,8,3
+as_competed,1968,Mexico City,ITA,Italy,16,3,299,7,9
+as_competed,1968,Mexico City,JPN,Japan,25,11,141,11,5
+as_competed,1968,Mexico City,NED,Netherlands,7,3,120,14,19
+as_competed,1968,Mexico City,NOR,Norway,2,1,93,19,30
+as_competed,1968,Mexico City,POL,Poland,18,5,96,18,7
+as_competed,1968,Mexico City,ROU,Romania,15,4,56,22,10
+as_competed,1968,Mexico City,RUS,Russia,0,0,8,44,45
+as_competed,1968,Mexico City,SUI,Switzerland,5,0,141,11,20
+as_competed,1968,Mexico City,SWE,Sweden,4,2,383,5,23
+as_competed,1968,Mexico City,URS,Soviet Union,91,29,455,3,2
+as_competed,1968,Mexico City,USA,United States,107,45,1345,1,1
+as_competed,1972,Munich,AUS,Australia,17,8,168,11,11
+as_competed,1972,Munich,AUT,Austria,3,0,71,23,24
+as_competed,1972,Munich,BEL,Belgium,2,0,117,15,29
+as_competed,1972,Munich,BOH,Bohemia,0,0,7,46,49
+as_competed,1972,Munich,CAN,Canada,5,0,113,17,19
+as_competed,1972,Munich,CHN,China,0,0,0,79,49
+as_competed,1972,Munich,CUB,Cuba,8,3,20,34,16
+as_competed,1972,Munich,DEN,Denmark,1,1,126,13,34
+as_competed,1972,Munich,FIN,Finland,8,3,252,9,16
+as_competed,1972,Munich,FRA,France,13,2,435,4,14
+as_competed,1972,Munich,FRG,West Germany,40,13,66,24,4
+as_competed,1972,Munich,GBR,Great Britain,18,4,515,3,9
+as_competed,1972,Munich,GDR,East Germany,66,20,91,21,3
+as_competed,1972,Munich,GER,Germany,0,0,373,6,49
+as_competed,1972,Munich,GRE,Greece,2,0,93,20,29
+as_competed,1972,Munich,HUN,Hungary,35,6,295,8,5
+as_competed,1972,Munich,ITA,Italy,18,5,317,7,9
+as_competed,1972,Munich,JPN,Japan,29,13,170,10,6
+as_competed,1972,Munich,NED,Netherlands,5,3,125,14,19
+as_competed,1972,Munich,NOR,Norway,4,2,97,19,23
+as_competed,1972,Munich,POL,Poland,21,7,117,15,7
+as_competed,1972,Munich,ROU,Romania,16,3,72,22,12
+as_competed,1972,Munich,RUS,Russia,0,0,8,45,49
+as_competed,1972,Munich,SUI,Switzerland,3,0,144,12,24
+as_competed,1972,Munich,SWE,Sweden,16,4,399,5,12
+as_competed,1972,Munich,URS,Soviet Union,99,50,554,2,1
+as_competed,1972,Munich,USA,United States,94,33,1439,1,2
+as_competed,1976,Montreal,AUS,Australia,5,0,173,12,20
+as_competed,1976,Montreal,AUT,Austria,1,0,72,25,34
+as_competed,1976,Montreal,BEL,Belgium,6,0,123,18,17
+as_competed,1976,Montreal,BOH,Bohemia,0,0,7,47,42
+as_competed,1976,Montreal,CAN,Canada,11,0,124,17,13
+as_competed,1976,Montreal,CHN,China,0,0,0,81,42
+as_competed,1976,Montreal,CUB,Cuba,13,6,33,30,10
+as_competed,1976,Montreal,DEN,Denmark,3,1,129,16,25
+as_competed,1976,Montreal,FIN,Finland,6,4,258,9,17
+as_competed,1976,Montreal,FRA,France,9,2,444,4,14
+as_competed,1976,Montreal,FRG,West Germany,39,10,105,20,4
+as_competed,1976,Montreal,GBR,Great Britain,13,3,528,3,10
+as_competed,1976,Montreal,GDR,East Germany,90,40,181,11,3
+as_competed,1976,Montreal,GER,Germany,0,0,373,6,42
+as_competed,1976,Montreal,GRE,Greece,0,0,93,23,42
+as_competed,1976,Montreal,HUN,Hungary,22,4,317,8,8
+as_competed,1976,Montreal,ITA,Italy,13,2,330,7,10
+as_competed,1976,Montreal,JPN,Japan,25,9,195,10,7
+as_competed,1976,Montreal,NED,Netherlands,5,0,130,15,20
+as_competed,1976,Montreal,NOR,Norway,2,1,99,21,26
+as_competed,1976,Montreal,POL,Poland,26,7,143,14,6
+as_competed,1976,Montreal,ROU,Romania,27,4,99,21,5
+as_competed,1976,Montreal,RUS,Russia,0,0,8,46,42
+as_competed,1976,Montreal,SUI,Switzerland,4,1,148,13,23
+as_competed,1976,Montreal,SWE,Sweden,5,4,404,5,20
+as_competed,1976,Montreal,URS,Soviet Union,125,49,679,2,1
+as_competed,1976,Montreal,USA,United States,94,34,1533,1,2
+as_competed,1980,Moskva,AUS,Australia,9,2,182,12,13
+as_competed,1980,Moskva,AUT,Austria,4,1,76,25,19
+as_competed,1980,Moskva,BEL,Belgium,1,1,124,18,30
+as_competed,1980,Moskva,BOH,Bohemia,0,0,7,50,37
+as_competed,1980,Moskva,CAN,Canada,0,0,124,18,37
+as_competed,1980,Moskva,CHN,China,0,0,0,84,37
+as_competed,1980,Moskva,CUB,Cuba,20,8,53,26,8
+as_competed,1980,Moskva,DEN,Denmark,5,2,134,15,17
+as_competed,1980,Moskva,FIN,Finland,8,3,266,10,15
+as_competed,1980,Moskva,FRA,France,14,6,458,4,10
+as_competed,1980,Moskva,FRG,West Germany,0,0,105,22,37
+as_competed,1980,Moskva,GBR,Great Britain,21,5,549,3,7
+as_competed,1980,Moskva,GDR,East Germany,126,47,307,9,2
+as_competed,1980,Moskva,GER,Germany,0,0,373,6,37
+as_competed,1980,Moskva,GRE,Greece,3,1,96,24,24
+as_competed,1980,Moskva,HUN,Hungary,32,7,349,7,4
+as_competed,1980,Moskva,ITA,Italy,15,8,345,8,9
+as_competed,1980,Moskva,JPN,Japan,0,0,195,11,37
+as_competed,1980,Moskva,NED,Netherlands,3,0,133,16,24
+as_competed,1980,Moskva,NOR,Norway,0,0,99,23,37
+as_competed,1980,Moskva,POL,Poland,32,3,175,13,4
+as_competed,1980,Moskva,ROU,Romania,25,6,124,18,6
+as_competed,1980,Moskva,RUS,Russia,0,0,8,49,37
+as_competed,1980,Moskva,SUI,Switzerland,2,2,150,14,27
+as_competed,1980,Moskva,SWE,Sweden,12,3,416,5,12
+as_competed,1980,Moskva,URS,Soviet Union,195,80,874,2,1
+as_competed,1980,Moskva,USA,United States,0,0,1533,1,37
+as_competed,1984,Los Angeles,AUS,Australia,24,4,206,12,10
+as_competed,1984,Los Angeles,AUT,Austria,3,1,79,25,23
+as_competed,1984,Los Angeles,BEL,Belgium,4,1,128,20,22
+as_competed,1984,Los Angeles,BOH,Bohemia,0,0,7,53,48
+as_competed,1984,Los Angeles,CAN,Canada,44,10,168,15,4
+as_competed,1984,Los Angeles,CHN,China,32,15,32,34,6
+as_competed,1984,Los Angeles,CUB,Cuba,0,0,53,27,48
+as_competed,1984,Los Angeles,DEN,Denmark,6,0,140,19,19
+as_competed,1984,Los Angeles,FIN,Finland,12,4,278,10,15
+as_competed,1984,Los Angeles,FRA,France,28,5,486,4,9
+as_competed,1984,Los Angeles,FRG,West Germany,59,17,164,16,2
+as_competed,1984,Los Angeles,GBR,Great Britain,37,5,586,3,5
+as_competed,1984,Los Angeles,GDR,East Germany,0,0,307,9,48
+as_competed,1984,Los Angeles,GER,Germany,0,0,373,7,48
+as_competed,1984,Los Angeles,GRE,Greece,2,0,98,24,30
+as_competed,1984,Los Angeles,HUN,Hungary,0,0,349,8,48
+as_competed,1984,Los Angeles,ITA,Italy,32,14,377,6,6
+as_competed,1984,Los Angeles,JPN,Japan,31,10,226,11,8
+as_competed,1984,Los Angeles,NED,Netherlands,13,5,146,18,14
+as_competed,1984,Los Angeles,NOR,Norway,3,0,102,23,23
+as_competed,1984,Los Angeles,POL,Poland,0,0,175,14,48
+as_competed,1984,Los Angeles,ROU,Romania,52,19,176,13,3
+as_competed,1984,Los Angeles,RUS,Russia,0,0,8,50,48
+as_competed,1984,Los Angeles,SUI,Switzerland,8,0,158,17,17
+as_competed,1984,Los Angeles,SWE,Sweden,19,2,435,5,11
+as_competed,1984,Los Angeles,URS,Soviet Union,0,0,874,2,48
+as_competed,1984,Los Angeles,USA,United States,173,82,1706,1,1
+as_competed,1988,Seoul,AUS,Australia,14,3,220,12,13
+as_competed,1988,Seoul,AUT,Austria,1,1,80,26,35
+as_competed,1988,Seoul,BEL,Belgium,2,0,130,22,30
+as_competed,1988,Seoul,BOH,Bohemia,0,0,7,54,53
+as_competed,1988,Seoul,CAN,Canada,10,3,178,16,19
+as_competed,1988,Seoul,CHN,China,28,5,60,28,7
+as_competed,1988,Seoul,CUB,Cuba,0,0,53,29,53
+as_competed,1988,Seoul,DEN,Denmark,4,2,144,20,25
+as_competed,1988,Seoul,FIN,Finland,4,1,282,10,25
+as_competed,1988,Seoul,FRA,France,16,6,502,4,11
+as_competed,1988,Seoul,FRG,West Germany,40,11,204,13,4
+as_competed,1988,Seoul,GBR,Great Britain,24,5,610,3,8
+as_competed,1988,Seoul,GDR,East Germany,102,37,409,6,2
+as_competed,1988,Seoul,GER,Germany,0,0,373,8,53
+as_competed,1988,Seoul,GRE,Greece,1,0,99,24,35
+as_competed,1988,Seoul,HUN,Hungary,23,11,372,9,10
+as_competed,1988,Seoul,ITA,Italy,14,6,391,7,13
+as_competed,1988,Seoul,JPN,Japan,14,4,240,11,13
+as_competed,1988,Seoul,NED,Netherlands,9,2,155,18,20
+as_competed,1988,Seoul,NOR,Norway,5,2,107,23,24
+as_competed,1988,Seoul,POL,Poland,16,2,191,15,11
+as_competed,1988,Seoul,ROU,Romania,24,7,200,14,8
+as_competed,1988,Seoul,RUS,Russia,0,0,8,51,53
+as_competed,1988,Seoul,SUI,Switzerland,4,0,162,17,25
+as_competed,1988,Seoul,SWE,Sweden,11,0,446,5,18
+as_competed,1988,Seoul,URS,Soviet Union,131,54,1005,2,1
+as_competed,1988,Seoul,USA,United States,94,36,1800,1,3
+as_competed,1992,Barcelona,AUS,Australia,27,7,247,12,9
+as_competed,1992,Barcelona,AUT,Austria,2,0,82,30,39
+as_competed,1992,Barcelona,BEL,Belgium,3,0,133,22,31
+as_competed,1992,Barcelona,BOH,Bohemia,0,0,7,58,65
+as_competed,1992,Barcelona,CAN,Canada,18,7,196,16,15
+as_competed,1992,Barcelona,CHN,China,53,16,113,24,4
+as_competed,1992,Barcelona,CUB,Cuba,31,14,84,28,5
+as_competed,1992,Barcelona,DEN,Denmark,6,1,150,20,25
+as_competed,1992,Barcelona,FIN,Finland,5,1,287,10,27
+as_competed,1992,Barcelona,FRA,France,29,8,531,4,7
+as_competed,1992,Barcelona,FRG,West Germany,0,0,204,15,65
+as_competed,1992,Barcelona,GBR,Great Britain,20,5,630,3,12
+as_competed,1992,Barcelona,GDR,East Germany,0,0,409,8,65
+as_competed,1992,Barcelona,GER,Germany,82,33,455,6,3
+as_competed,1992,Barcelona,GRE,Greece,2,2,101,26,39
+as_competed,1992,Barcelona,HUN,Hungary,30,11,402,9,6
+as_competed,1992,Barcelona,ITA,Italy,19,6,410,7,13
+as_competed,1992,Barcelona,JPN,Japan,22,3,262,11,10
+as_competed,1992,Barcelona,NED,Netherlands,15,2,170,17,18
+as_competed,1992,Barcelona,NOR,Norway,7,2,114,23,23
+as_competed,1992,Barcelona,POL,Poland,19,3,210,14,13
+as_competed,1992,Barcelona,ROU,Romania,18,4,218,13,15
+as_competed,1992,Barcelona,RUS,Russia,0,0,8,53,65
+as_competed,1992,Barcelona,SUI,Switzerland,1,1,163,19,50
+as_competed,1992,Barcelona,SWE,Sweden,12,1,458,5,19
+as_competed,1992,Barcelona,URS,Soviet Union,0,0,1005,2,65
+as_competed,1992,Barcelona,USA,United States,108,37,1908,1,2
+as_competed,1996,Atlanta,AUS,Australia,41,9,288,11,5
+as_competed,1996,Atlanta,AUT,Austria,3,0,85,29,41
+as_competed,1996,Atlanta,BEL,Belgium,6,2,139,23,29
+as_competed,1996,Atlanta,BOH,Bohemia,0,0,7,64,80
+as_competed,1996,Atlanta,CAN,Canada,22,3,218,15,11
+as_competed,1996,Atlanta,CHN,China,50,16,163,20,4
+as_competed,1996,Atlanta,CUB,Cuba,25,9,109,27,9
+as_competed,1996,Atlanta,DEN,Denmark,6,4,156,21,29
+as_competed,1996,Atlanta,FIN,Finland,4,1,291,10,37
+as_competed,1996,Atlanta,FRA,France,37,15,568,4,6
+as_competed,1996,Atlanta,FRG,West Germany,0,0,204,16,80
+as_competed,1996,Atlanta,GBR,Great Britain,15,1,645,3,17
+as_competed,1996,Atlanta,GDR,East Germany,0,0,409,9,80
+as_competed,1996,Atlanta,GER,Germany,65,20,520,5,2
+as_competed,1996,Atlanta,GRE,Greece,8,4,109,27,24
+as_competed,1996,Atlanta,HUN,Hungary,21,7,423,8,12
+as_competed,1996,Atlanta,ITA,Italy,35,13,445,7,7
+as_competed,1996,Atlanta,JPN,Japan,14,3,276,12,21
+as_competed,1996,Atlanta,NED,Netherlands,19,4,189,17,13
+as_competed,1996,Atlanta,NOR,Norway,7,2,121,25,27
+as_competed,1996,Atlanta,POL,Poland,17,7,227,14,15
+as_competed,1996,Atlanta,ROU,Romania,19,4,237,13,13
+as_competed,1996,Atlanta,RUS,Russia,63,26,71,31,3
+as_competed,1996,Atlanta,SUI,Switzerland,7,4,170,19,27
+as_competed,1996,Atlanta,SWE,Sweden,8,2,466,6,24
+as_competed,1996,Atlanta,URS,Soviet Union,0,0,1005,2,80
+as_competed,1996,Atlanta,USA,United States,101,44,2009,1,1
+as_competed,2000,Sydney,AUS,Australia,58,16,346,10,3
+as_competed,2000,Sydney,AUT,Austria,3,2,88,30,49
+as_competed,2000,Sydney,BEL,Belgium,5,0,144,24,35
+as_competed,2000,Sydney,BOH,Bohemia,0,0,7,72,81
+as_competed,2000,Sydney,CAN,Canada,14,3,232,15,17
+as_competed,2000,Sydney,CHN,China,58,28,221,16,3
+as_competed,2000,Sydney,CUB,Cuba,29,11,138,26,8
+as_competed,2000,Sydney,DEN,Denmark,6,2,162,21,31
+as_competed,2000,Sydney,FIN,Finland,4,2,295,11,43
+as_competed,2000,Sydney,FRA,France,38,13,606,4,6
+as_competed,2000,Sydney,FRG,West Germany,0,0,204,18,81
+as_competed,2000,Sydney,GBR,Great Britain,28,11,673,3,9
+as_competed,2000,Sydney,GDR,East Germany,0,0,409,9,81
+as_competed,2000,Sydney,GER,Germany,56,13,576,5,5
+as_competed,2000,Sydney,GRE,Greece,13,4,122,28,19
+as_competed,2000,Sydney,HUN,Hungary,17,8,440,8,15
+as_competed,2000,Sydney,ITA,Italy,34,13,479,6,7
+as_competed,2000,Sydney,JPN,Japan,18,5,294,12,14
+as_competed,2000,Sydney,NED,Netherlands,25,12,214,17,12
+as_competed,2000,Sydney,NOR,Norway,10,4,131,27,24
+as_competed,2000,Sydney,POL,Poland,14,6,241,14,17
+as_competed,2000,Sydney,ROU,Romania,26,11,263,13,11
+as_competed,2000,Sydney,RUS,Russia,89,32,160,22,2
+as_competed,2000,Sydney,SUI,Switzerland,9,1,179,20,25
+as_competed,2000,Sydney,SWE,Sweden,12,4,478,7,21
+as_competed,2000,Sydney,URS,Soviet Union,0,0,1005,2,81
+as_competed,2000,Sydney,USA,United States,91,36,2100,1,1
+as_competed,2004,Athina,AUS,Australia,50,17,396,10,4
+as_competed,2004,Athina,AUT,Austria,7,2,95,31,28
+as_competed,2004,Athina,BEL,Belgium,3,1,147,25,51
+as_competed,2004,Athina,BOH,Bohemia,0,0,7,78,75
+as_competed,2004,Athina,CAN,Canada,12,3,244,17,19
+as_competed,2004,Athina,CHN,China,63,32,284,13,3
+as_competed,2004,Athina,CUB,Cuba,27,9,165,24,11
+as_competed,2004,Athina,DEN,Denmark,8,2,170,23,25
+as_competed,2004,Athina,FIN,Finland,2,0,297,12,58
+as_competed,2004,Athina,FRA,France,33,11,639,4,7
+as_competed,2004,Athina,FRG,West Germany,0,0,204,20,75
+as_competed,2004,Athina,GBR,Great Britain,30,9,703,3,9
+as_competed,2004,Athina,GDR,East Germany,0,0,409,9,75
+as_competed,2004,Athina,GER,Germany,49,13,625,5,5
+as_competed,2004,Athina,GRE,Greece,16,6,138,27,17
+as_competed,2004,Athina,HUN,Hungary,17,8,457,8,16
+as_competed,2004,Athina,ITA,Italy,32,10,511,6,8
+as_competed,2004,Athina,JPN,Japan,37,16,331,11,6
+as_competed,2004,Athina,NED,Netherlands,22,4,236,18,12
+as_competed,2004,Athina,NOR,Norway,6,5,137,28,32
+as_competed,2004,Athina,POL,Poland,10,3,251,15,22
+as_competed,2004,Athina,ROU,Romania,19,8,282,14,15
+as_competed,2004,Athina,RUS,Russia,90,28,250,16,2
+as_competed,2004,Athina,SUI,Switzerland,5,1,184,21,37
+as_competed,2004,Athina,SWE,Sweden,7,4,485,7,28
+as_competed,2004,Athina,URS,Soviet Union,0,0,1005,2,75
+as_competed,2004,Athina,USA,United States,101,36,2201,1,1
+as_competed,2008,Beijing,AUS,Australia,46,14,442,9,5
+as_competed,2008,Beijing,AUT,Austria,3,0,98,31,51
+as_competed,2008,Beijing,BEL,Belgium,2,1,149,25,57
+as_competed,2008,Beijing,BOH,Bohemia,0,0,7,80,87
+as_competed,2008,Beijing,CAN,Canada,19,3,263,16,13
+as_competed,2008,Beijing,CHN,China,100,51,384,11,2
+as_competed,2008,Beijing,CUB,Cuba,24,2,189,23,12
+as_competed,2008,Beijing,DEN,Denmark,7,2,177,24,26
+as_competed,2008,Beijing,FIN,Finland,4,1,301,14,44
+as_competed,2008,Beijing,FRA,France,41,7,680,4,6
+as_competed,2008,Beijing,FRG,West Germany,0,0,204,21,87
+as_competed,2008,Beijing,GBR,Great Britain,48,19,751,3,4
+as_competed,2008,Beijing,GDR,East Germany,0,0,409,10,87
+as_competed,2008,Beijing,GER,Germany,41,16,666,5,6
+as_competed,2008,Beijing,GRE,Greece,4,0,142,28,44
+as_competed,2008,Beijing,HUN,Hungary,10,3,467,8,20
+as_competed,2008,Beijing,ITA,Italy,27,8,538,6,9
+as_competed,2008,Beijing,JPN,Japan,25,9,356,12,11
+as_competed,2008,Beijing,NED,Netherlands,16,7,252,18,16
+as_competed,2008,Beijing,NOR,Norway,9,3,146,26,22
+as_competed,2008,Beijing,POL,Poland,10,3,261,17,20
+as_competed,2008,Beijing,ROU,Romania,8,4,290,15,25
+as_competed,2008,Beijing,RUS,Russia,72,23,322,13,3
+as_competed,2008,Beijing,SUI,Switzerland,7,2,191,22,26
+as_competed,2008,Beijing,SWE,Sweden,5,0,490,7,38
+as_competed,2008,Beijing,URS,Soviet Union,0,0,1005,2,87
+as_competed,2008,Beijing,USA,United States,110,36,2311,1,1
+as_competed,2012,London,AUS,Australia,35,7,477,9,7
+as_competed,2012,London,AUT,Austria,0,0,98,34,86
+as_competed,2012,London,BEL,Belgium,3,0,152,25,49
+as_competed,2012,London,BOH,Bohemia,0,0,7,82,86
+as_competed,2012,London,CAN,Canada,18,1,281,16,13
+as_competed,2012,London,CHN,China,88,38,472,10,2
+as_competed,2012,London,CUB,Cuba,14,5,203,22,17
+as_competed,2012,London,DEN,Denmark,9,2,186,24,27
+as_competed,2012,London,FIN,Finland,3,0,304,14,49
+as_competed,2012,London,FRA,France,35,11,715,4,7
+as_competed,2012,London,FRG,West Germany,0,0,204,21,86
+as_competed,2012,London,GBR,Great Britain,65,29,816,3,4
+as_competed,2012,London,GDR,East Germany,0,0,409,11,86
+as_competed,2012,London,GER,Germany,44,11,710,5,5
+as_competed,2012,London,GRE,Greece,2,0,144,27,55
+as_competed,2012,London,HUN,Hungary,18,8,485,8,13
+as_competed,2012,London,ITA,Italy,28,8,566,6,9
+as_competed,2012,London,JPN,Japan,38,7,394,13,6
+as_competed,2012,London,NED,Netherlands,20,6,272,17,11
+as_competed,2012,London,NOR,Norway,4,2,150,26,42
+as_competed,2012,London,POL,Poland,10,2,271,18,24
+as_competed,2012,London,ROU,Romania,9,2,299,15,27
+as_competed,2012,London,RUS,Russia,82,24,404,12,3
+as_competed,2012,London,SUI,Switzerland,4,2,195,23,42
+as_competed,2012,London,SWE,Sweden,8,1,498,7,29
+as_competed,2012,London,URS,Soviet Union,0,0,1005,2,86
+as_competed,2012,London,USA,United States,103,46,2414,1,1
+as_competed,2016,Rio de Janeiro,AUS,Australia,29,8,506,9,8
+as_competed,2016,Rio de Janeiro,AUT,Austria,1,0,99,35,67
+as_competed,2016,Rio de Janeiro,BEL,Belgium,6,2,158,25,39
+as_competed,2016,Rio de Janeiro,BOH,Bohemia,0,0,7,85,87
+as_competed,2016,Rio de Janeiro,CAN,Canada,22,4,303,15,10
+as_competed,2016,Rio de Janeiro,CHN,China,70,26,542,7,2
+as_competed,2016,Rio de Janeiro,CUB,Cuba,11,5,214,21,22
+as_competed,2016,Rio de Janeiro,DEN,Denmark,15,2,201,24,18
+as_competed,2016,Rio de Janeiro,FIN,Finland,1,0,305,14,67
+as_competed,2016,Rio de Janeiro,FRA,France,42,10,757,4,5
+as_competed,2016,Rio de Janeiro,FRG,West Germany,0,0,204,22,87
+as_competed,2016,Rio de Janeiro,GBR,Great Britain,67,27,883,3,3
+as_competed,2016,Rio de Janeiro,GDR,East Germany,0,0,409,13,87
+as_competed,2016,Rio de Janeiro,GER,Germany,42,17,752,5,5
+as_competed,2016,Rio de Janeiro,GRE,Greece,6,3,150,27,39
+as_competed,2016,Rio de Janeiro,HUN,Hungary,15,8,500,10,18
+as_competed,2016,Rio de Janeiro,ITA,Italy,28,8,594,6,9
+as_competed,2016,Rio de Janeiro,JPN,Japan,41,12,435,12,7
+as_competed,2016,Rio de Janeiro,NED,Netherlands,19,8,291,17,12
+as_competed,2016,Rio de Janeiro,NOR,Norway,4,0,154,26,44
+as_competed,2016,Rio de Janeiro,POL,Poland,11,2,282,18,22
+as_competed,2016,Rio de Janeiro,ROU,Romania,4,1,303,15,44
+as_competed,2016,Rio de Janeiro,RUS,Russia,56,19,460,11,4
+as_competed,2016,Rio de Janeiro,SUI,Switzerland,7,3,202,23,36
+as_competed,2016,Rio de Janeiro,SWE,Sweden,11,2,509,8,22
+as_competed,2016,Rio de Janeiro,URS,Soviet Union,0,0,1005,2,87
+as_competed,2016,Rio de Janeiro,USA,United States,121,46,2535,1,1
+as_competed,2020,Tokyo,AUS,Australia,46,17,552,8,6
+as_competed,2020,Tokyo,AUT,Austria,7,1,106,36,33
+as_competed,2020,Tokyo,BEL,Belgium,7,3,165,25,33
+as_competed,2020,Tokyo,BOH,Bohemia,0,0,7,91,94
+as_competed,2020,Tokyo,CAN,Canada,24,7,327,14,11
+as_competed,2020,Tokyo,CHN,China,88,38,630,7,2
+as_competed,2020,Tokyo,CUB,Cuba,15,7,229,20,18
+as_competed,2020,Tokyo,DEN,Denmark,11,3,212,23,23
+as_competed,2020,Tokyo,FIN,Finland,2,0,307,16,66
+as_competed,2020,Tokyo,FRA,France,33,10,790,4,10
+as_competed,2020,Tokyo,FRG,West Germany,0,0,204,24,94
+as_competed,2020,Tokyo,GBR,Great Britain,65,22,948,3,4
+as_competed,2020,Tokyo,GDR,East Germany,0,0,409,13,94
+as_competed,2020,Tokyo,GER,Germany,37,10,789,5,8
+as_competed,2020,Tokyo,GRE,Greece,4,2,154,28,47
+as_competed,2020,Tokyo,HUN,Hungary,20,6,520,9,13
+as_competed,2020,Tokyo,ITA,Italy,40,10,634,6,7
+as_competed,2020,Tokyo,JPN,Japan,58,27,493,11,5
+as_competed,2020,Tokyo,NED,Netherlands,36,10,327,14,9
+as_competed,2020,Tokyo,NOR,Norway,8,4,162,27,29
+as_competed,2020,Tokyo,POL,Poland,14,4,296,18,19
+as_competed,2020,Tokyo,ROU,Romania,4,1,307,16,47
+as_competed,2020,Tokyo,RUS,Russia,0,0,460,12,94
+as_competed,2020,Tokyo,SUI,Switzerland,13,3,215,22,20
+as_competed,2020,Tokyo,SWE,Sweden,9,3,518,10,26
+as_competed,2020,Tokyo,URS,Soviet Union,0,0,1005,2,94
+as_competed,2020,Tokyo,USA,United States,113,39,2648,1,1
+as_competed,2024,Paris,AUS,Australia,52,18,604,8,5
+as_competed,2024,Paris,AUT,Austria,5,2,111,36,43
+as_competed,2024,Paris,BEL,Belgium,9,3,174,26,22
+as_competed,2024,Paris,BOH,Bohemia,0,0,7,94,93
+as_competed,2024,Paris,CAN,Canada,27,9,354,15,11
+as_competed,2024,Paris,CHN,China,91,40,721,6,2
+as_competed,2024,Paris,CUB,Cuba,9,2,238,20,22
+as_competed,2024,Paris,DEN,Denmark,9,2,221,23,22
+as_competed,2024,Paris,FIN,Finland,0,0,307,18,93
+as_competed,2024,Paris,FRA,France,64,16,854,4,3
+as_competed,2024,Paris,FRG,West Germany,0,0,204,24,93
+as_competed,2024,Paris,GBR,Great Britain,63,13,1011,2,4
+as_competed,2024,Paris,GDR,East Germany,0,0,409,13,93
+as_competed,2024,Paris,GER,Germany,31,11,820,5,10
+as_competed,2024,Paris,GRE,Greece,8,1,162,29,26
+as_competed,2024,Paris,HUN,Hungary,18,6,538,9,14
+as_competed,2024,Paris,ITA,Italy,36,12,670,7,7
+as_competed,2024,Paris,JPN,Japan,45,20,538,9,6
+as_competed,2024,Paris,NED,Netherlands,34,15,361,14,8
+as_competed,2024,Paris,NOR,Norway,8,4,170,27,26
+as_competed,2024,Paris,POL,Poland,10,1,306,19,21
+as_competed,2024,Paris,ROU,Romania,9,3,316,16,22
+as_competed,2024,Paris,RUS,Russia,0,0,460,12,93
+as_competed,2024,Paris,SUI,Switzerland,8,1,223,22,26
+as_competed,2024,Paris,SWE,Sweden,11,4,529,11,19
+as_competed,2024,Paris,URS,Soviet Union,0,0,1005,3,93
+as_competed,2024,Paris,USA,United States,122,39,2770,1,1
+merged,1896,Athina,AUS,Australia,3,2,3,9,9
+merged,1896,Athina,AUT,Austria,5,2,5,8,8
+merged,1896,Athina,BEL,Belgium,0,0,0,11,11
+merged,1896,Athina,BOH,Bohemia,0,0,0,11,11
+merged,1896,Athina,CAN,Canada,0,0,0,11,11
+merged,1896,Athina,CHN,China,0,0,0,11,11
+merged,1896,Athina,CUB,Cuba,0,0,0,11,11
+merged,1896,Athina,DEN,Denmark,6,1,6,6,6
+merged,1896,Athina,FIN,Finland,0,0,0,11,11
+merged,1896,Athina,FRA,France,11,5,11,4,4
+merged,1896,Athina,FRG,West Germany,0,0,0,11,11
+merged,1896,Athina,GBR,Great Britain,9,3,9,5,5
+merged,1896,Athina,GDR,East Germany,0,0,0,11,11
+merged,1896,Athina,GER,Germany,14,7,14,3,3
+merged,1896,Athina,GRE,Greece,44,10,44,1,1
+merged,1896,Athina,HUN,Hungary,6,2,6,6,6
+merged,1896,Athina,ITA,Italy,0,0,0,11,11
+merged,1896,Athina,JPN,Japan,0,0,0,11,11
+merged,1896,Athina,NED,Netherlands,0,0,0,11,11
+merged,1896,Athina,NOR,Norway,0,0,0,11,11
+merged,1896,Athina,POL,Poland,0,0,0,11,11
+merged,1896,Athina,ROU,Romania,0,0,0,11,11
+merged,1896,Athina,RUS,Russia (incl. USSR),0,0,0,11,11
+merged,1896,Athina,SUI,Switzerland,3,1,3,9,9
+merged,1896,Athina,SWE,Sweden,0,0,0,11,11
+merged,1896,Athina,USA,United States,19,11,19,2,2
+merged,1900,Paris,AUS,Australia,6,3,9,11,9
+merged,1900,Paris,AUT,Austria,6,0,11,9,9
+merged,1900,Paris,BEL,Belgium,18,6,18,6,4
+merged,1900,Paris,BOH,Bohemia,3,0,3,15,14
+merged,1900,Paris,CAN,Canada,2,1,2,16,15
+merged,1900,Paris,CHN,China,0,0,0,26,25
+merged,1900,Paris,CUB,Cuba,2,1,2,16,15
+merged,1900,Paris,DEN,Denmark,7,2,13,7,7
+merged,1900,Paris,FIN,Finland,0,0,0,26,25
+merged,1900,Paris,FRA,France,102,28,113,1,1
+merged,1900,Paris,FRG,West Germany,0,0,0,26,25
+merged,1900,Paris,GBR,Great Britain,42,19,51,3,3
+merged,1900,Paris,GDR,East Germany,0,0,0,26,25
+merged,1900,Paris,GER,Germany,8,4,22,5,6
+merged,1900,Paris,GRE,Greece,0,0,44,4,25
+merged,1900,Paris,HUN,Hungary,5,1,11,9,11
+merged,1900,Paris,ITA,Italy,5,3,5,13,11
+merged,1900,Paris,JPN,Japan,0,0,0,26,25
+merged,1900,Paris,NED,Netherlands,7,1,7,12,7
+merged,1900,Paris,NOR,Norway,5,0,5,13,11
+merged,1900,Paris,POL,Poland,0,0,0,26,25
+merged,1900,Paris,ROU,Romania,0,0,0,26,25
+merged,1900,Paris,RUS,Russia (incl. USSR),0,0,0,26,25
+merged,1900,Paris,SUI,Switzerland,9,6,12,8,5
+merged,1900,Paris,SWE,Sweden,2,1,2,16,15
+merged,1900,Paris,USA,United States,54,21,73,2,2
+merged,1904,St. Louis,AUS,Australia,4,0,13,10,4
+merged,1904,St. Louis,AUT,Austria,4,2,15,7,4
+merged,1904,St. Louis,BEL,Belgium,0,0,18,6,13
+merged,1904,St. Louis,BOH,Bohemia,0,0,3,17,13
+merged,1904,St. Louis,CAN,Canada,6,4,8,12,3
+merged,1904,St. Louis,CHN,China,0,0,0,26,13
+merged,1904,St. Louis,CUB,Cuba,4,4,6,15,4
+merged,1904,St. Louis,DEN,Denmark,0,0,13,10,13
+merged,1904,St. Louis,FIN,Finland,0,0,0,26,13
+merged,1904,St. Louis,FRA,France,2,0,115,2,9
+merged,1904,St. Louis,FRG,West Germany,0,0,0,26,13
+merged,1904,St. Louis,GBR,Great Britain,2,1,53,3,9
+merged,1904,St. Louis,GDR,East Germany,0,0,0,26,13
+merged,1904,St. Louis,GER,Germany,16,4,38,5,2
+merged,1904,St. Louis,GRE,Greece,2,1,46,4,9
+merged,1904,St. Louis,HUN,Hungary,4,2,15,7,4
+merged,1904,St. Louis,ITA,Italy,0,0,5,16,13
+merged,1904,St. Louis,JPN,Japan,0,0,0,26,13
+merged,1904,St. Louis,NED,Netherlands,0,0,7,13,13
+merged,1904,St. Louis,NOR,Norway,2,2,7,13,9
+merged,1904,St. Louis,POL,Poland,0,0,0,26,13
+merged,1904,St. Louis,ROU,Romania,0,0,0,26,13
+merged,1904,St. Louis,RUS,Russia (incl. USSR),0,0,0,26,13
+merged,1904,St. Louis,SUI,Switzerland,3,1,15,7,8
+merged,1904,St. Louis,SWE,Sweden,0,0,2,18,13
+merged,1904,St. Louis,USA,United States,230,76,303,1,1
+merged,1906,Athina,AUS,Australia,3,0,16,12,14
+merged,1906,Athina,AUT,Austria,9,3,24,8,9
+merged,1906,Athina,BEL,Belgium,7,2,25,6,11
+merged,1906,Athina,BOH,Bohemia,2,0,5,18,16
+merged,1906,Athina,CAN,Canada,2,1,10,14,16
+merged,1906,Athina,CHN,China,0,0,0,27,19
+merged,1906,Athina,CUB,Cuba,0,0,6,17,19
+merged,1906,Athina,DEN,Denmark,6,3,19,11,12
+merged,1906,Athina,FIN,Finland,4,2,4,19,13
+merged,1906,Athina,FRA,France,41,15,156,2,1
+merged,1906,Athina,FRG,West Germany,0,0,0,27,19
+merged,1906,Athina,GBR,Great Britain,25,8,78,4,3
+merged,1906,Athina,GDR,East Germany,0,0,0,27,19
+merged,1906,Athina,GER,Germany,14,4,52,5,6
+merged,1906,Athina,GRE,Greece,35,8,81,3,2
+merged,1906,Athina,HUN,Hungary,10,2,25,6,8
+merged,1906,Athina,ITA,Italy,16,7,21,10,5
+merged,1906,Athina,JPN,Japan,0,0,0,27,19
+merged,1906,Athina,NED,Netherlands,3,0,10,14,14
+merged,1906,Athina,NOR,Norway,2,1,9,16,16
+merged,1906,Athina,POL,Poland,0,0,0,27,19
+merged,1906,Athina,ROU,Romania,0,0,0,27,19
+merged,1906,Athina,RUS,Russia (incl. USSR),0,0,0,27,19
+merged,1906,Athina,SUI,Switzerland,8,4,23,9,10
+merged,1906,Athina,SWE,Sweden,14,2,16,12,6
+merged,1906,Athina,USA,United States,23,12,326,1,4
+merged,1908,London,AUS,Australia,0,0,16,15,20
+merged,1908,London,AUT,Austria,1,0,25,10,19
+merged,1908,London,BEL,Belgium,8,1,33,8,8
+merged,1908,London,BOH,Bohemia,2,0,7,18,16
+merged,1908,London,CAN,Canada,16,3,26,9,5
+merged,1908,London,CHN,China,0,0,0,30,20
+merged,1908,London,CUB,Cuba,0,0,6,19,20
+merged,1908,London,DEN,Denmark,5,0,24,12,10
+merged,1908,London,FIN,Finland,5,1,9,17,10
+merged,1908,London,FRA,France,19,5,175,3,4
+merged,1908,London,FRG,West Germany,0,0,0,30,20
+merged,1908,London,GBR,Great Britain,143,56,221,2,1
+merged,1908,London,GDR,East Germany,0,0,0,30,20
+merged,1908,London,GER,Germany,13,3,65,5,6
+merged,1908,London,GRE,Greece,4,0,85,4,13
+merged,1908,London,HUN,Hungary,9,3,34,7,7
+merged,1908,London,ITA,Italy,4,2,25,10,13
+merged,1908,London,JPN,Japan,0,0,0,30,20
+merged,1908,London,NED,Netherlands,2,0,12,16,16
+merged,1908,London,NOR,Norway,8,2,17,14,8
+merged,1908,London,POL,Poland,0,0,0,30,20
+merged,1908,London,ROU,Romania,0,0,0,30,20
+merged,1908,London,RUS,Russia (incl. USSR),3,1,3,21,15
+merged,1908,London,SUI,Switzerland,0,0,23,13,20
+merged,1908,London,SWE,Sweden,25,8,41,6,3
+merged,1908,London,USA,United States,46,22,372,1,2
+merged,1912,Stockholm,AUS,Australia,0,0,16,16,19
+merged,1912,Stockholm,AUT,Austria,4,0,29,13,16
+merged,1912,Stockholm,BEL,Belgium,6,2,39,8,12
+merged,1912,Stockholm,BOH,Bohemia,0,0,7,21,19
+merged,1912,Stockholm,CAN,Canada,8,3,34,11,9
+merged,1912,Stockholm,CHN,China,0,0,0,30,19
+merged,1912,Stockholm,CUB,Cuba,0,0,6,22,19
+merged,1912,Stockholm,DEN,Denmark,12,1,36,9,7
+merged,1912,Stockholm,FIN,Finland,26,9,35,10,4
+merged,1912,Stockholm,FRA,France,14,7,189,3,6
+merged,1912,Stockholm,FRG,West Germany,0,0,0,30,19
+merged,1912,Stockholm,GBR,Great Britain,41,10,262,2,3
+merged,1912,Stockholm,GDR,East Germany,0,0,0,30,19
+merged,1912,Stockholm,GER,Germany,25,5,90,5,5
+merged,1912,Stockholm,GRE,Greece,2,1,87,6,18
+merged,1912,Stockholm,HUN,Hungary,8,3,42,7,9
+merged,1912,Stockholm,ITA,Italy,6,3,31,12,12
+merged,1912,Stockholm,JPN,Japan,0,0,0,30,19
+merged,1912,Stockholm,NED,Netherlands,3,0,15,17,17
+merged,1912,Stockholm,NOR,Norway,10,4,27,14,8
+merged,1912,Stockholm,POL,Poland,0,0,0,30,19
+merged,1912,Stockholm,ROU,Romania,0,0,0,30,19
+merged,1912,Stockholm,RUS,Russia (incl. USSR),5,0,8,19,15
+merged,1912,Stockholm,SUI,Switzerland,0,0,23,15,19
+merged,1912,Stockholm,SWE,Sweden,65,24,106,4,1
+merged,1912,Stockholm,USA,United States,62,25,434,1,2
+merged,1920,Antwerpen,AUS,Australia,3,0,19,17,14
+merged,1920,Antwerpen,AUT,Austria,0,0,29,15,23
+merged,1920,Antwerpen,BEL,Belgium,36,14,75,7,5
+merged,1920,Antwerpen,BOH,Bohemia,0,0,7,21,23
+merged,1920,Antwerpen,CAN,Canada,9,3,43,12,13
+merged,1920,Antwerpen,CHN,China,0,0,0,34,23
+merged,1920,Antwerpen,CUB,Cuba,0,0,6,22,23
+merged,1920,Antwerpen,DEN,Denmark,13,3,49,11,9
+merged,1920,Antwerpen,FIN,Finland,34,15,69,8,6
+merged,1920,Antwerpen,FRA,France,41,9,230,3,4
+merged,1920,Antwerpen,FRG,West Germany,0,0,0,34,23
+merged,1920,Antwerpen,GBR,Great Britain,42,14,304,2,3
+merged,1920,Antwerpen,GDR,East Germany,0,0,0,34,23
+merged,1920,Antwerpen,GER,Germany,0,0,90,5,23
+merged,1920,Antwerpen,GRE,Greece,1,0,88,6,20
+merged,1920,Antwerpen,HUN,Hungary,0,0,42,13,23
+merged,1920,Antwerpen,ITA,Italy,23,13,54,10,8
+merged,1920,Antwerpen,JPN,Japan,2,0,2,26,17
+merged,1920,Antwerpen,NED,Netherlands,11,4,26,16,10
+merged,1920,Antwerpen,NOR,Norway,28,10,55,9,7
+merged,1920,Antwerpen,POL,Poland,0,0,0,34,23
+merged,1920,Antwerpen,ROU,Romania,0,0,0,34,23
+merged,1920,Antwerpen,RUS,Russia (incl. USSR),0,0,8,20,23
+merged,1920,Antwerpen,SUI,Switzerland,11,2,34,14,10
+merged,1920,Antwerpen,SWE,Sweden,64,19,170,4,2
+merged,1920,Antwerpen,USA,United States,95,41,529,1,1
+merged,1924,Paris,AUS,Australia,6,3,25,17,14
+merged,1924,Paris,AUT,Austria,4,0,33,16,17
+merged,1924,Paris,BEL,Belgium,13,3,88,7,8
+merged,1924,Paris,BOH,Bohemia,0,0,7,23,28
+merged,1924,Paris,CAN,Canada,4,0,47,14,17
+merged,1924,Paris,CHN,China,0,0,0,40,28
+merged,1924,Paris,CUB,Cuba,0,0,6,24,28
+merged,1924,Paris,DEN,Denmark,9,2,58,12,12
+merged,1924,Paris,FIN,Finland,37,14,106,5,2
+merged,1924,Paris,FRA,France,37,13,267,3,2
+merged,1924,Paris,FRG,West Germany,0,0,0,40,28
+merged,1924,Paris,GBR,Great Britain,34,9,338,2,4
+merged,1924,Paris,GDR,East Germany,0,0,0,40,28
+merged,1924,Paris,GER,Germany,0,0,90,6,28
+merged,1924,Paris,GRE,Greece,0,0,88,7,28
+merged,1924,Paris,HUN,Hungary,9,2,51,13,12
+merged,1924,Paris,ITA,Italy,16,8,70,9,7
+merged,1924,Paris,JPN,Japan,1,0,3,26,22
+merged,1924,Paris,NED,Netherlands,10,4,36,15,9
+merged,1924,Paris,NOR,Norway,10,5,65,10,9
+merged,1924,Paris,POL,Poland,2,0,2,30,20
+merged,1924,Paris,ROU,Romania,1,0,1,35,22
+merged,1924,Paris,RUS,Russia (incl. USSR),0,0,8,22,28
+merged,1924,Paris,SUI,Switzerland,25,7,59,11,6
+merged,1924,Paris,SWE,Sweden,29,4,199,4,5
+merged,1924,Paris,USA,United States,99,45,628,1,1
+merged,1928,Amsterdam,AUS,Australia,4,1,29,17,19
+merged,1928,Amsterdam,AUT,Austria,3,2,36,16,22
+merged,1928,Amsterdam,BEL,Belgium,3,0,91,7,22
+merged,1928,Amsterdam,BOH,Bohemia,0,0,7,25,34
+merged,1928,Amsterdam,CAN,Canada,15,4,62,13,9
+merged,1928,Amsterdam,CHN,China,0,0,0,44,34
+merged,1928,Amsterdam,CUB,Cuba,0,0,6,28,34
+merged,1928,Amsterdam,DEN,Denmark,6,3,64,12,14
+merged,1928,Amsterdam,FIN,Finland,25,8,131,5,3
+merged,1928,Amsterdam,FRA,France,21,6,288,3,5
+merged,1928,Amsterdam,FRG,West Germany,0,0,0,44,34
+merged,1928,Amsterdam,GBR,Great Britain,20,3,358,2,6
+merged,1928,Amsterdam,GDR,East Germany,0,0,0,44,34
+merged,1928,Amsterdam,GER,Germany,31,10,121,6,2
+merged,1928,Amsterdam,GRE,Greece,0,0,88,9,34
+merged,1928,Amsterdam,HUN,Hungary,9,4,60,14,11
+merged,1928,Amsterdam,ITA,Italy,19,7,89,8,7
+merged,1928,Amsterdam,JPN,Japan,5,2,8,23,15
+merged,1928,Amsterdam,NED,Netherlands,19,6,55,15,7
+merged,1928,Amsterdam,NOR,Norway,4,1,69,11,19
+merged,1928,Amsterdam,POL,Poland,5,1,7,25,15
+merged,1928,Amsterdam,ROU,Romania,0,0,1,38,34
+merged,1928,Amsterdam,RUS,Russia (incl. USSR),0,0,8,23,34
+merged,1928,Amsterdam,SUI,Switzerland,15,7,74,10,9
+merged,1928,Amsterdam,SWE,Sweden,25,7,224,4,3
+merged,1928,Amsterdam,USA,United States,56,22,684,1,1
+merged,1932,Los Angeles,AUS,Australia,5,3,34,17,14
+merged,1932,Los Angeles,AUT,Austria,5,1,41,16,14
+merged,1932,Los Angeles,BEL,Belgium,0,0,91,8,28
+merged,1932,Los Angeles,BOH,Bohemia,0,0,7,26,28
+merged,1932,Los Angeles,CAN,Canada,15,2,77,10,9
+merged,1932,Los Angeles,CHN,China,0,0,0,45,28
+merged,1932,Los Angeles,CUB,Cuba,0,0,6,28,28
+merged,1932,Los Angeles,DEN,Denmark,6,0,70,13,13
+merged,1932,Los Angeles,FIN,Finland,25,5,156,5,3
+merged,1932,Los Angeles,FRA,France,19,10,307,3,6
+merged,1932,Los Angeles,FRG,West Germany,0,0,0,45,28
+merged,1932,Los Angeles,GBR,Great Britain,16,4,374,2,8
+merged,1932,Los Angeles,GDR,East Germany,0,0,0,45,28
+merged,1932,Los Angeles,GER,Germany,21,4,142,6,5
+merged,1932,Los Angeles,GRE,Greece,0,0,88,9,28
+merged,1932,Los Angeles,HUN,Hungary,15,6,75,11,9
+merged,1932,Los Angeles,ITA,Italy,36,12,125,7,2
+merged,1932,Los Angeles,JPN,Japan,18,7,26,19,7
+merged,1932,Los Angeles,NED,Netherlands,7,2,62,15,11
+merged,1932,Los Angeles,NOR,Norway,0,0,69,14,28
+merged,1932,Los Angeles,POL,Poland,7,2,14,22,11
+merged,1932,Los Angeles,ROU,Romania,0,0,1,41,28
+merged,1932,Los Angeles,RUS,Russia (incl. USSR),0,0,8,25,28
+merged,1932,Los Angeles,SUI,Switzerland,1,0,75,11,22
+merged,1932,Los Angeles,SWE,Sweden,23,9,247,4,4
+merged,1932,Los Angeles,USA,United States,103,41,787,1,1
+merged,1936,Berlin,AUS,Australia,1,0,35,18,25
+merged,1936,Berlin,AUT,Austria,13,4,54,16,12
+merged,1936,Berlin,BEL,Belgium,2,0,93,8,22
+merged,1936,Berlin,BOH,Bohemia,0,0,7,28,33
+merged,1936,Berlin,CAN,Canada,9,1,86,12,13
+merged,1936,Berlin,CHN,China,0,0,0,46,33
+merged,1936,Berlin,CUB,Cuba,0,0,6,29,33
+merged,1936,Berlin,DEN,Denmark,5,0,75,14,19
+merged,1936,Berlin,FIN,Finland,19,7,175,6,5
+merged,1936,Berlin,FRA,France,19,7,326,3,5
+merged,1936,Berlin,FRG,West Germany,0,0,0,46,33
+merged,1936,Berlin,GBR,Great Britain,14,4,388,2,11
+merged,1936,Berlin,GDR,East Germany,0,0,0,46,33
+merged,1936,Berlin,GER,Germany,89,33,231,5,1
+merged,1936,Berlin,GRE,Greece,0,0,88,11,33
+merged,1936,Berlin,HUN,Hungary,16,10,91,10,10
+merged,1936,Berlin,ITA,Italy,22,8,147,7,3
+merged,1936,Berlin,JPN,Japan,18,6,44,17,7
+merged,1936,Berlin,NED,Netherlands,17,6,79,13,8
+merged,1936,Berlin,NOR,Norway,6,1,75,14,17
+merged,1936,Berlin,POL,Poland,6,0,20,23,17
+merged,1936,Berlin,ROU,Romania,1,0,2,41,25
+merged,1936,Berlin,RUS,Russia (incl. USSR),0,0,8,26,33
+merged,1936,Berlin,SUI,Switzerland,17,3,92,9,8
+merged,1936,Berlin,SWE,Sweden,20,6,267,4,4
+merged,1936,Berlin,USA,United States,56,24,843,1,2
+merged,1948,London,AUS,Australia,13,2,48,17,11
+merged,1948,London,AUT,Austria,4,1,58,16,19
+merged,1948,London,BEL,Belgium,7,2,100,10,14
+merged,1948,London,BOH,Bohemia,0,0,7,30,38
+merged,1948,London,CAN,Canada,3,0,89,13,21
+merged,1948,London,CHN,China,0,0,0,54,38
+merged,1948,London,CUB,Cuba,1,0,7,30,28
+merged,1948,London,DEN,Denmark,20,5,95,11,7
+merged,1948,London,FIN,Finland,18,6,193,6,9
+merged,1948,London,FRA,France,29,10,355,3,3
+merged,1948,London,FRG,West Germany,0,0,0,54,38
+merged,1948,London,GBR,Great Britain,23,3,411,2,6
+merged,1948,London,GDR,East Germany,0,0,0,54,38
+merged,1948,London,GER,Germany,0,0,231,5,38
+merged,1948,London,GRE,Greece,0,0,88,14,38
+merged,1948,London,HUN,Hungary,26,10,117,8,5
+merged,1948,London,ITA,Italy,27,8,174,7,4
+merged,1948,London,JPN,Japan,0,0,44,18,38
+merged,1948,London,NED,Netherlands,16,5,95,11,10
+merged,1948,London,NOR,Norway,7,1,82,15,14
+merged,1948,London,POL,Poland,1,0,21,22,28
+merged,1948,London,ROU,Romania,0,0,2,43,38
+merged,1948,London,RUS,Russia (incl. USSR),0,0,8,29,38
+merged,1948,London,SUI,Switzerland,19,5,111,9,8
+merged,1948,London,SWE,Sweden,44,16,311,4,2
+merged,1948,London,USA,United States,84,38,927,1,1
+merged,1952,Helsinki,AUS,Australia,11,6,59,18,11
+merged,1952,Helsinki,AUT,Austria,2,0,60,17,29
+merged,1952,Helsinki,BEL,Belgium,4,2,104,10,21
+merged,1952,Helsinki,BOH,Bohemia,0,0,7,34,44
+merged,1952,Helsinki,CAN,Canada,3,1,92,13,24
+merged,1952,Helsinki,CHN,China,0,0,0,57,44
+merged,1952,Helsinki,CUB,Cuba,0,0,7,34,44
+merged,1952,Helsinki,DEN,Denmark,6,2,101,11,16
+merged,1952,Helsinki,FIN,Finland,22,6,215,6,6
+merged,1952,Helsinki,FRA,France,18,6,373,3,8
+merged,1952,Helsinki,FRG,West Germany,0,0,0,57,44
+merged,1952,Helsinki,GBR,Great Britain,11,1,422,2,11
+merged,1952,Helsinki,GDR,East Germany,0,0,0,57,44
+merged,1952,Helsinki,GER,Germany,24,0,255,5,5
+merged,1952,Helsinki,GRE,Greece,0,0,88,14,44
+merged,1952,Helsinki,HUN,Hungary,42,16,159,8,3
+merged,1952,Helsinki,ITA,Italy,21,8,195,7,7
+merged,1952,Helsinki,JPN,Japan,8,1,52,20,14
+merged,1952,Helsinki,NED,Netherlands,5,0,100,12,17
+merged,1952,Helsinki,NOR,Norway,5,3,87,15,17
+merged,1952,Helsinki,POL,Poland,4,1,25,23,21
+merged,1952,Helsinki,ROU,Romania,4,1,6,39,21
+merged,1952,Helsinki,RUS,Russia (incl. USSR),70,22,78,16,2
+merged,1952,Helsinki,SUI,Switzerland,14,2,125,9,9
+merged,1952,Helsinki,SWE,Sweden,35,12,346,4,4
+merged,1952,Helsinki,USA,United States,76,40,1003,1,1
+merged,1956,Melbourne,AUS,Australia,35,13,94,15,3
+merged,1956,Melbourne,AUT,Austria,2,0,62,20,25
+merged,1956,Melbourne,BEL,Belgium,2,0,106,11,25
+merged,1956,Melbourne,BOH,Bohemia,0,0,7,38,39
+merged,1956,Melbourne,CAN,Canada,6,2,98,14,15
+merged,1956,Melbourne,CHN,China,0,0,0,60,39
+merged,1956,Melbourne,CUB,Cuba,0,0,7,38,39
+merged,1956,Melbourne,DEN,Denmark,4,1,105,12,20
+merged,1956,Melbourne,FIN,Finland,15,3,230,6,10
+merged,1956,Melbourne,FRA,France,14,4,387,3,11
+merged,1956,Melbourne,FRG,West Germany,0,0,0,60,39
+merged,1956,Melbourne,GBR,Great Britain,24,6,446,2,7
+merged,1956,Melbourne,GDR,East Germany,0,0,0,60,39
+merged,1956,Melbourne,GER,Germany,26,6,281,5,4
+merged,1956,Melbourne,GRE,Greece,1,0,89,17,31
+merged,1956,Melbourne,HUN,Hungary,26,9,185,8,4
+merged,1956,Melbourne,ITA,Italy,25,8,220,7,6
+merged,1956,Melbourne,JPN,Japan,17,4,69,18,9
+merged,1956,Melbourne,NED,Netherlands,0,0,100,13,39
+merged,1956,Melbourne,NOR,Norway,3,1,90,16,23
+merged,1956,Melbourne,POL,Poland,9,1,34,23,13
+merged,1956,Melbourne,ROU,Romania,13,5,19,26,12
+merged,1956,Melbourne,RUS,Russia (incl. USSR),98,37,176,9,1
+merged,1956,Melbourne,SUI,Switzerland,1,0,126,10,31
+merged,1956,Melbourne,SWE,Sweden,19,8,365,4,8
+merged,1956,Melbourne,USA,United States,74,32,1077,1,2
+merged,1960,Roma,AUS,Australia,22,8,116,11,5
+merged,1960,Roma,AUT,Austria,2,1,64,20,24
+merged,1960,Roma,BEL,Belgium,4,0,110,13,19
+merged,1960,Roma,BOH,Bohemia,0,0,7,40,45
+merged,1960,Roma,CAN,Canada,1,0,99,15,31
+merged,1960,Roma,CHN,China,0,0,0,68,45
+merged,1960,Roma,CUB,Cuba,0,0,7,40,45
+merged,1960,Roma,DEN,Denmark,6,2,111,12,14
+merged,1960,Roma,FIN,Finland,5,1,235,8,17
+merged,1960,Roma,FRA,France,5,0,392,3,17
+merged,1960,Roma,FRG,West Germany,0,0,0,68,45
+merged,1960,Roma,GBR,Great Britain,20,2,466,2,8
+merged,1960,Roma,GDR,East Germany,0,0,0,68,45
+merged,1960,Roma,GER,Germany,42,12,323,5,3
+merged,1960,Roma,GRE,Greece,1,1,90,17,31
+merged,1960,Roma,HUN,Hungary,21,6,206,9,6
+merged,1960,Roma,ITA,Italy,36,13,256,7,4
+merged,1960,Roma,JPN,Japan,18,4,87,18,9
+merged,1960,Roma,NED,Netherlands,3,0,103,14,21
+merged,1960,Roma,NOR,Norway,1,1,91,16,31
+merged,1960,Roma,POL,Poland,21,4,55,21,6
+merged,1960,Roma,ROU,Romania,10,3,29,25,10
+merged,1960,Roma,RUS,Russia (incl. USSR),103,43,279,6,1
+merged,1960,Roma,SUI,Switzerland,6,0,132,10,14
+merged,1960,Roma,SWE,Sweden,6,1,371,4,14
+merged,1960,Roma,USA,United States,71,34,1148,1,2
+merged,1964,Tokyo,AUS,Australia,18,6,134,11,8
+merged,1964,Tokyo,AUT,Austria,0,0,64,21,42
+merged,1964,Tokyo,BEL,Belgium,3,2,113,14,23
+merged,1964,Tokyo,BOH,Bohemia,0,0,7,42,42
+merged,1964,Tokyo,CAN,Canada,4,1,103,16,21
+merged,1964,Tokyo,CHN,China,0,0,0,71,42
+merged,1964,Tokyo,CUB,Cuba,1,0,8,39,28
+merged,1964,Tokyo,DEN,Denmark,6,2,117,12,16
+merged,1964,Tokyo,FIN,Finland,5,3,240,8,18
+merged,1964,Tokyo,FRA,France,15,1,407,3,10
+merged,1964,Tokyo,FRG,West Germany,0,0,0,71,42
+merged,1964,Tokyo,GBR,Great Britain,18,4,484,2,8
+merged,1964,Tokyo,GDR,East Germany,0,0,0,71,42
+merged,1964,Tokyo,GER,Germany,50,10,373,5,3
+merged,1964,Tokyo,GRE,Greece,0,0,90,18,42
+merged,1964,Tokyo,HUN,Hungary,22,10,228,9,7
+merged,1964,Tokyo,ITA,Italy,27,10,283,7,5
+merged,1964,Tokyo,JPN,Japan,29,16,116,13,4
+merged,1964,Tokyo,NED,Netherlands,10,2,113,14,13
+merged,1964,Tokyo,NOR,Norway,0,0,91,17,42
+merged,1964,Tokyo,POL,Poland,23,7,78,20,6
+merged,1964,Tokyo,ROU,Romania,12,2,41,23,12
+merged,1964,Tokyo,RUS,Russia (incl. USSR),93,30,372,6,1
+merged,1964,Tokyo,SUI,Switzerland,4,1,136,10,21
+merged,1964,Tokyo,SWE,Sweden,8,2,379,4,15
+merged,1964,Tokyo,USA,United States,90,36,1238,1,2
+merged,1968,Mexico City,AUS,Australia,17,5,151,10,8
+merged,1968,Mexico City,AUT,Austria,4,0,68,21,23
+merged,1968,Mexico City,BEL,Belgium,2,0,115,15,30
+merged,1968,Mexico City,BOH,Bohemia,0,0,7,45,45
+merged,1968,Mexico City,CAN,Canada,5,1,108,16,20
+merged,1968,Mexico City,CHN,China,0,0,0,76,45
+merged,1968,Mexico City,CUB,Cuba,4,0,12,36,23
+merged,1968,Mexico City,DEN,Denmark,8,1,125,13,17
+merged,1968,Mexico City,FIN,Finland,4,1,244,9,23
+merged,1968,Mexico City,FRA,France,15,7,422,4,10
+merged,1968,Mexico City,FRG,West Germany,26,5,26,28,4
+merged,1968,Mexico City,GBR,Great Britain,13,5,497,2,12
+merged,1968,Mexico City,GDR,East Germany,25,9,25,29,5
+merged,1968,Mexico City,GER,Germany,0,0,373,6,45
+merged,1968,Mexico City,GRE,Greece,1,0,91,20,38
+merged,1968,Mexico City,HUN,Hungary,32,10,260,8,3
+merged,1968,Mexico City,ITA,Italy,16,3,299,7,9
+merged,1968,Mexico City,JPN,Japan,25,11,141,11,5
+merged,1968,Mexico City,NED,Netherlands,7,3,120,14,19
+merged,1968,Mexico City,NOR,Norway,2,1,93,19,30
+merged,1968,Mexico City,POL,Poland,18,5,96,18,7
+merged,1968,Mexico City,ROU,Romania,15,4,56,22,10
+merged,1968,Mexico City,RUS,Russia (incl. USSR),91,29,463,3,2
+merged,1968,Mexico City,SUI,Switzerland,5,0,141,11,20
+merged,1968,Mexico City,SWE,Sweden,4,2,383,5,23
+merged,1968,Mexico City,USA,United States,107,45,1345,1,1
+merged,1972,Munich,AUS,Australia,17,8,168,11,11
+merged,1972,Munich,AUT,Austria,3,0,71,23,24
+merged,1972,Munich,BEL,Belgium,2,0,117,15,29
+merged,1972,Munich,BOH,Bohemia,0,0,7,45,49
+merged,1972,Munich,CAN,Canada,5,0,113,17,19
+merged,1972,Munich,CHN,China,0,0,0,78,49
+merged,1972,Munich,CUB,Cuba,8,3,20,34,16
+merged,1972,Munich,DEN,Denmark,1,1,126,13,34
+merged,1972,Munich,FIN,Finland,8,3,252,9,16
+merged,1972,Munich,FRA,France,13,2,435,4,14
+merged,1972,Munich,FRG,West Germany,40,13,66,24,4
+merged,1972,Munich,GBR,Great Britain,18,4,515,3,9
+merged,1972,Munich,GDR,East Germany,66,20,91,21,3
+merged,1972,Munich,GER,Germany,0,0,373,6,49
+merged,1972,Munich,GRE,Greece,2,0,93,20,29
+merged,1972,Munich,HUN,Hungary,35,6,295,8,5
+merged,1972,Munich,ITA,Italy,18,5,317,7,9
+merged,1972,Munich,JPN,Japan,29,13,170,10,6
+merged,1972,Munich,NED,Netherlands,5,3,125,14,19
+merged,1972,Munich,NOR,Norway,4,2,97,19,23
+merged,1972,Munich,POL,Poland,21,7,117,15,7
+merged,1972,Munich,ROU,Romania,16,3,72,22,12
+merged,1972,Munich,RUS,Russia (incl. USSR),99,50,562,2,1
+merged,1972,Munich,SUI,Switzerland,3,0,144,12,24
+merged,1972,Munich,SWE,Sweden,16,4,399,5,12
+merged,1972,Munich,USA,United States,94,33,1439,1,2
+merged,1976,Montreal,AUS,Australia,5,0,173,12,20
+merged,1976,Montreal,AUT,Austria,1,0,72,25,34
+merged,1976,Montreal,BEL,Belgium,6,0,123,18,17
+merged,1976,Montreal,BOH,Bohemia,0,0,7,46,42
+merged,1976,Montreal,CAN,Canada,11,0,124,17,13
+merged,1976,Montreal,CHN,China,0,0,0,80,42
+merged,1976,Montreal,CUB,Cuba,13,6,33,30,10
+merged,1976,Montreal,DEN,Denmark,3,1,129,16,25
+merged,1976,Montreal,FIN,Finland,6,4,258,9,17
+merged,1976,Montreal,FRA,France,9,2,444,4,14
+merged,1976,Montreal,FRG,West Germany,39,10,105,20,4
+merged,1976,Montreal,GBR,Great Britain,13,3,528,3,10
+merged,1976,Montreal,GDR,East Germany,90,40,181,11,3
+merged,1976,Montreal,GER,Germany,0,0,373,6,42
+merged,1976,Montreal,GRE,Greece,0,0,93,23,42
+merged,1976,Montreal,HUN,Hungary,22,4,317,8,8
+merged,1976,Montreal,ITA,Italy,13,2,330,7,10
+merged,1976,Montreal,JPN,Japan,25,9,195,10,7
+merged,1976,Montreal,NED,Netherlands,5,0,130,15,20
+merged,1976,Montreal,NOR,Norway,2,1,99,21,26
+merged,1976,Montreal,POL,Poland,26,7,143,14,6
+merged,1976,Montreal,ROU,Romania,27,4,99,21,5
+merged,1976,Montreal,RUS,Russia (incl. USSR),125,49,687,2,1
+merged,1976,Montreal,SUI,Switzerland,4,1,148,13,23
+merged,1976,Montreal,SWE,Sweden,5,4,404,5,20
+merged,1976,Montreal,USA,United States,94,34,1533,1,2
+merged,1980,Moskva,AUS,Australia,9,2,182,12,13
+merged,1980,Moskva,AUT,Austria,4,1,76,25,19
+merged,1980,Moskva,BEL,Belgium,1,1,124,18,30
+merged,1980,Moskva,BOH,Bohemia,0,0,7,49,37
+merged,1980,Moskva,CAN,Canada,0,0,124,18,37
+merged,1980,Moskva,CHN,China,0,0,0,83,37
+merged,1980,Moskva,CUB,Cuba,20,8,53,26,8
+merged,1980,Moskva,DEN,Denmark,5,2,134,15,17
+merged,1980,Moskva,FIN,Finland,8,3,266,10,15
+merged,1980,Moskva,FRA,France,14,6,458,4,10
+merged,1980,Moskva,FRG,West Germany,0,0,105,22,37
+merged,1980,Moskva,GBR,Great Britain,21,5,549,3,7
+merged,1980,Moskva,GDR,East Germany,126,47,307,9,2
+merged,1980,Moskva,GER,Germany,0,0,373,6,37
+merged,1980,Moskva,GRE,Greece,3,1,96,24,24
+merged,1980,Moskva,HUN,Hungary,32,7,349,7,4
+merged,1980,Moskva,ITA,Italy,15,8,345,8,9
+merged,1980,Moskva,JPN,Japan,0,0,195,11,37
+merged,1980,Moskva,NED,Netherlands,3,0,133,16,24
+merged,1980,Moskva,NOR,Norway,0,0,99,23,37
+merged,1980,Moskva,POL,Poland,32,3,175,13,4
+merged,1980,Moskva,ROU,Romania,25,6,124,18,6
+merged,1980,Moskva,RUS,Russia (incl. USSR),195,80,882,2,1
+merged,1980,Moskva,SUI,Switzerland,2,2,150,14,27
+merged,1980,Moskva,SWE,Sweden,12,3,416,5,12
+merged,1980,Moskva,USA,United States,0,0,1533,1,37
+merged,1984,Los Angeles,AUS,Australia,24,4,206,12,10
+merged,1984,Los Angeles,AUT,Austria,3,1,79,25,23
+merged,1984,Los Angeles,BEL,Belgium,4,1,128,20,22
+merged,1984,Los Angeles,BOH,Bohemia,0,0,7,52,48
+merged,1984,Los Angeles,CAN,Canada,44,10,168,15,4
+merged,1984,Los Angeles,CHN,China,32,15,32,34,6
+merged,1984,Los Angeles,CUB,Cuba,0,0,53,27,48
+merged,1984,Los Angeles,DEN,Denmark,6,0,140,19,19
+merged,1984,Los Angeles,FIN,Finland,12,4,278,10,15
+merged,1984,Los Angeles,FRA,France,28,5,486,4,9
+merged,1984,Los Angeles,FRG,West Germany,59,17,164,16,2
+merged,1984,Los Angeles,GBR,Great Britain,37,5,586,3,5
+merged,1984,Los Angeles,GDR,East Germany,0,0,307,9,48
+merged,1984,Los Angeles,GER,Germany,0,0,373,7,48
+merged,1984,Los Angeles,GRE,Greece,2,0,98,24,30
+merged,1984,Los Angeles,HUN,Hungary,0,0,349,8,48
+merged,1984,Los Angeles,ITA,Italy,32,14,377,6,6
+merged,1984,Los Angeles,JPN,Japan,31,10,226,11,8
+merged,1984,Los Angeles,NED,Netherlands,13,5,146,18,14
+merged,1984,Los Angeles,NOR,Norway,3,0,102,23,23
+merged,1984,Los Angeles,POL,Poland,0,0,175,14,48
+merged,1984,Los Angeles,ROU,Romania,52,19,176,13,3
+merged,1984,Los Angeles,RUS,Russia (incl. USSR),0,0,882,2,48
+merged,1984,Los Angeles,SUI,Switzerland,8,0,158,17,17
+merged,1984,Los Angeles,SWE,Sweden,19,2,435,5,11
+merged,1984,Los Angeles,USA,United States,173,82,1706,1,1
+merged,1988,Seoul,AUS,Australia,14,3,220,12,13
+merged,1988,Seoul,AUT,Austria,1,1,80,26,35
+merged,1988,Seoul,BEL,Belgium,2,0,130,22,30
+merged,1988,Seoul,BOH,Bohemia,0,0,7,53,53
+merged,1988,Seoul,CAN,Canada,10,3,178,16,19
+merged,1988,Seoul,CHN,China,28,5,60,28,7
+merged,1988,Seoul,CUB,Cuba,0,0,53,29,53
+merged,1988,Seoul,DEN,Denmark,4,2,144,20,25
+merged,1988,Seoul,FIN,Finland,4,1,282,10,25
+merged,1988,Seoul,FRA,France,16,6,502,4,11
+merged,1988,Seoul,FRG,West Germany,40,11,204,13,4
+merged,1988,Seoul,GBR,Great Britain,24,5,610,3,8
+merged,1988,Seoul,GDR,East Germany,102,37,409,6,2
+merged,1988,Seoul,GER,Germany,0,0,373,8,53
+merged,1988,Seoul,GRE,Greece,1,0,99,24,35
+merged,1988,Seoul,HUN,Hungary,23,11,372,9,10
+merged,1988,Seoul,ITA,Italy,14,6,391,7,13
+merged,1988,Seoul,JPN,Japan,14,4,240,11,13
+merged,1988,Seoul,NED,Netherlands,9,2,155,18,20
+merged,1988,Seoul,NOR,Norway,5,2,107,23,24
+merged,1988,Seoul,POL,Poland,16,2,191,15,11
+merged,1988,Seoul,ROU,Romania,24,7,200,14,8
+merged,1988,Seoul,RUS,Russia (incl. USSR),131,54,1013,2,1
+merged,1988,Seoul,SUI,Switzerland,4,0,162,17,25
+merged,1988,Seoul,SWE,Sweden,11,0,446,5,18
+merged,1988,Seoul,USA,United States,94,36,1800,1,3
+merged,1992,Barcelona,AUS,Australia,27,7,247,12,9
+merged,1992,Barcelona,AUT,Austria,2,0,82,29,39
+merged,1992,Barcelona,BEL,Belgium,3,0,133,22,31
+merged,1992,Barcelona,BOH,Bohemia,0,0,7,56,65
+merged,1992,Barcelona,CAN,Canada,18,7,196,16,15
+merged,1992,Barcelona,CHN,China,53,16,113,24,4
+merged,1992,Barcelona,CUB,Cuba,31,14,84,27,5
+merged,1992,Barcelona,DEN,Denmark,6,1,150,20,25
+merged,1992,Barcelona,FIN,Finland,5,1,287,10,27
+merged,1992,Barcelona,FRA,France,29,8,531,4,7
+merged,1992,Barcelona,FRG,West Germany,0,0,204,15,65
+merged,1992,Barcelona,GBR,Great Britain,20,5,630,3,12
+merged,1992,Barcelona,GDR,East Germany,0,0,409,8,65
+merged,1992,Barcelona,GER,Germany,82,33,455,6,3
+merged,1992,Barcelona,GRE,Greece,2,2,101,25,39
+merged,1992,Barcelona,HUN,Hungary,30,11,402,9,6
+merged,1992,Barcelona,ITA,Italy,19,6,410,7,13
+merged,1992,Barcelona,JPN,Japan,22,3,262,11,10
+merged,1992,Barcelona,NED,Netherlands,15,2,170,17,18
+merged,1992,Barcelona,NOR,Norway,7,2,114,23,23
+merged,1992,Barcelona,POL,Poland,19,3,210,14,13
+merged,1992,Barcelona,ROU,Romania,18,4,218,13,15
+merged,1992,Barcelona,RUS,Russia (incl. USSR),112,45,1125,2,1
+merged,1992,Barcelona,SUI,Switzerland,1,1,163,19,50
+merged,1992,Barcelona,SWE,Sweden,12,1,458,5,19
+merged,1992,Barcelona,USA,United States,108,37,1908,1,2
+merged,1996,Atlanta,AUS,Australia,41,9,288,11,5
+merged,1996,Atlanta,AUT,Austria,3,0,85,28,41
+merged,1996,Atlanta,BEL,Belgium,6,2,139,23,29
+merged,1996,Atlanta,BOH,Bohemia,0,0,7,62,80
+merged,1996,Atlanta,CAN,Canada,22,3,218,15,11
+merged,1996,Atlanta,CHN,China,50,16,163,20,4
+merged,1996,Atlanta,CUB,Cuba,25,9,109,26,9
+merged,1996,Atlanta,DEN,Denmark,6,4,156,21,29
+merged,1996,Atlanta,FIN,Finland,4,1,291,10,37
+merged,1996,Atlanta,FRA,France,37,15,568,4,6
+merged,1996,Atlanta,FRG,West Germany,0,0,204,16,80
+merged,1996,Atlanta,GBR,Great Britain,15,1,645,3,17
+merged,1996,Atlanta,GDR,East Germany,0,0,409,9,80
+merged,1996,Atlanta,GER,Germany,65,20,520,5,2
+merged,1996,Atlanta,GRE,Greece,8,4,109,26,24
+merged,1996,Atlanta,HUN,Hungary,21,7,423,8,12
+merged,1996,Atlanta,ITA,Italy,35,13,445,7,7
+merged,1996,Atlanta,JPN,Japan,14,3,276,12,21
+merged,1996,Atlanta,NED,Netherlands,19,4,189,17,13
+merged,1996,Atlanta,NOR,Norway,7,2,121,25,27
+merged,1996,Atlanta,POL,Poland,17,7,227,14,15
+merged,1996,Atlanta,ROU,Romania,19,4,237,13,13
+merged,1996,Atlanta,RUS,Russia (incl. USSR),63,26,1188,2,3
+merged,1996,Atlanta,SUI,Switzerland,7,4,170,19,27
+merged,1996,Atlanta,SWE,Sweden,8,2,466,6,24
+merged,1996,Atlanta,USA,United States,101,44,2009,1,1
+merged,2000,Sydney,AUS,Australia,58,16,346,10,3
+merged,2000,Sydney,AUT,Austria,3,2,88,28,49
+merged,2000,Sydney,BEL,Belgium,5,0,144,23,35
+merged,2000,Sydney,BOH,Bohemia,0,0,7,70,81
+merged,2000,Sydney,CAN,Canada,14,3,232,15,17
+merged,2000,Sydney,CHN,China,58,28,221,16,3
+merged,2000,Sydney,CUB,Cuba,29,11,138,25,8
+merged,2000,Sydney,DEN,Denmark,6,2,162,21,31
+merged,2000,Sydney,FIN,Finland,4,2,295,11,43
+merged,2000,Sydney,FRA,France,38,13,606,4,6
+merged,2000,Sydney,FRG,West Germany,0,0,204,18,81
+merged,2000,Sydney,GBR,Great Britain,28,11,673,3,9
+merged,2000,Sydney,GDR,East Germany,0,0,409,9,81
+merged,2000,Sydney,GER,Germany,56,13,576,5,5
+merged,2000,Sydney,GRE,Greece,13,4,122,27,19
+merged,2000,Sydney,HUN,Hungary,17,8,440,8,15
+merged,2000,Sydney,ITA,Italy,34,13,479,6,7
+merged,2000,Sydney,JPN,Japan,18,5,294,12,14
+merged,2000,Sydney,NED,Netherlands,25,12,214,17,12
+merged,2000,Sydney,NOR,Norway,10,4,131,26,24
+merged,2000,Sydney,POL,Poland,14,6,241,14,17
+merged,2000,Sydney,ROU,Romania,26,11,263,13,11
+merged,2000,Sydney,RUS,Russia (incl. USSR),89,32,1277,2,2
+merged,2000,Sydney,SUI,Switzerland,9,1,179,20,25
+merged,2000,Sydney,SWE,Sweden,12,4,478,7,21
+merged,2000,Sydney,USA,United States,91,36,2100,1,1
+merged,2004,Athina,AUS,Australia,50,17,396,10,4
+merged,2004,Athina,AUT,Austria,7,2,95,29,28
+merged,2004,Athina,BEL,Belgium,3,1,147,24,51
+merged,2004,Athina,BOH,Bohemia,0,0,7,76,75
+merged,2004,Athina,CAN,Canada,12,3,244,16,19
+merged,2004,Athina,CHN,China,63,32,284,13,3
+merged,2004,Athina,CUB,Cuba,27,9,165,23,11
+merged,2004,Athina,DEN,Denmark,8,2,170,22,25
+merged,2004,Athina,FIN,Finland,2,0,297,12,58
+merged,2004,Athina,FRA,France,33,11,639,4,7
+merged,2004,Athina,FRG,West Germany,0,0,204,19,75
+merged,2004,Athina,GBR,Great Britain,30,9,703,3,9
+merged,2004,Athina,GDR,East Germany,0,0,409,9,75
+merged,2004,Athina,GER,Germany,49,13,625,5,5
+merged,2004,Athina,GRE,Greece,16,6,138,26,17
+merged,2004,Athina,HUN,Hungary,17,8,457,8,16
+merged,2004,Athina,ITA,Italy,32,10,511,6,8
+merged,2004,Athina,JPN,Japan,37,16,331,11,6
+merged,2004,Athina,NED,Netherlands,22,4,236,17,12
+merged,2004,Athina,NOR,Norway,6,5,137,27,32
+merged,2004,Athina,POL,Poland,10,3,251,15,22
+merged,2004,Athina,ROU,Romania,19,8,282,14,15
+merged,2004,Athina,RUS,Russia (incl. USSR),90,28,1367,2,2
+merged,2004,Athina,SUI,Switzerland,5,1,184,20,37
+merged,2004,Athina,SWE,Sweden,7,4,485,7,28
+merged,2004,Athina,USA,United States,101,36,2201,1,1
+merged,2008,Beijing,AUS,Australia,46,14,442,9,5
+merged,2008,Beijing,AUT,Austria,3,0,98,29,51
+merged,2008,Beijing,BEL,Belgium,2,1,149,24,57
+merged,2008,Beijing,BOH,Bohemia,0,0,7,78,87
+merged,2008,Beijing,CAN,Canada,19,3,263,15,13
+merged,2008,Beijing,CHN,China,100,51,384,11,2
+merged,2008,Beijing,CUB,Cuba,24,2,189,22,12
+merged,2008,Beijing,DEN,Denmark,7,2,177,23,26
+merged,2008,Beijing,FIN,Finland,4,1,301,13,44
+merged,2008,Beijing,FRA,France,41,7,680,4,6
+merged,2008,Beijing,FRG,West Germany,0,0,204,20,87
+merged,2008,Beijing,GBR,Great Britain,48,19,751,3,4
+merged,2008,Beijing,GDR,East Germany,0,0,409,10,87
+merged,2008,Beijing,GER,Germany,41,16,666,5,6
+merged,2008,Beijing,GRE,Greece,4,0,142,27,44
+merged,2008,Beijing,HUN,Hungary,10,3,467,8,20
+merged,2008,Beijing,ITA,Italy,27,8,538,6,9
+merged,2008,Beijing,JPN,Japan,25,9,356,12,11
+merged,2008,Beijing,NED,Netherlands,16,7,252,17,16
+merged,2008,Beijing,NOR,Norway,9,3,146,25,22
+merged,2008,Beijing,POL,Poland,10,3,261,16,20
+merged,2008,Beijing,ROU,Romania,8,4,290,14,25
+merged,2008,Beijing,RUS,Russia (incl. USSR),72,23,1439,2,3
+merged,2008,Beijing,SUI,Switzerland,7,2,191,21,26
+merged,2008,Beijing,SWE,Sweden,5,0,490,7,38
+merged,2008,Beijing,USA,United States,110,36,2311,1,1
+merged,2012,London,AUS,Australia,35,7,477,9,7
+merged,2012,London,AUT,Austria,0,0,98,32,86
+merged,2012,London,BEL,Belgium,3,0,152,24,49
+merged,2012,London,BOH,Bohemia,0,0,7,80,86
+merged,2012,London,CAN,Canada,18,1,281,15,13
+merged,2012,London,CHN,China,88,38,472,10,2
+merged,2012,London,CUB,Cuba,14,5,203,21,17
+merged,2012,London,DEN,Denmark,9,2,186,23,27
+merged,2012,London,FIN,Finland,3,0,304,13,49
+merged,2012,London,FRA,France,35,11,715,4,7
+merged,2012,London,FRG,West Germany,0,0,204,20,86
+merged,2012,London,GBR,Great Britain,65,29,816,3,4
+merged,2012,London,GDR,East Germany,0,0,409,11,86
+merged,2012,London,GER,Germany,44,11,710,5,5
+merged,2012,London,GRE,Greece,2,0,144,26,55
+merged,2012,London,HUN,Hungary,18,8,485,8,13
+merged,2012,London,ITA,Italy,28,8,566,6,9
+merged,2012,London,JPN,Japan,38,7,394,12,6
+merged,2012,London,NED,Netherlands,20,6,272,16,11
+merged,2012,London,NOR,Norway,4,2,150,25,42
+merged,2012,London,POL,Poland,10,2,271,17,24
+merged,2012,London,ROU,Romania,9,2,299,14,27
+merged,2012,London,RUS,Russia (incl. USSR),82,24,1521,2,3
+merged,2012,London,SUI,Switzerland,4,2,195,22,42
+merged,2012,London,SWE,Sweden,8,1,498,7,29
+merged,2012,London,USA,United States,103,46,2414,1,1
+merged,2016,Rio de Janeiro,AUS,Australia,29,8,506,9,8
+merged,2016,Rio de Janeiro,AUT,Austria,1,0,99,33,67
+merged,2016,Rio de Janeiro,BEL,Belgium,6,2,158,24,39
+merged,2016,Rio de Janeiro,BOH,Bohemia,0,0,7,83,87
+merged,2016,Rio de Janeiro,CAN,Canada,22,4,303,14,10
+merged,2016,Rio de Janeiro,CHN,China,70,26,542,7,2
+merged,2016,Rio de Janeiro,CUB,Cuba,11,5,214,20,22
+merged,2016,Rio de Janeiro,DEN,Denmark,15,2,201,23,18
+merged,2016,Rio de Janeiro,FIN,Finland,1,0,305,13,67
+merged,2016,Rio de Janeiro,FRA,France,42,10,757,4,5
+merged,2016,Rio de Janeiro,FRG,West Germany,0,0,204,21,87
+merged,2016,Rio de Janeiro,GBR,Great Britain,67,27,883,3,3
+merged,2016,Rio de Janeiro,GDR,East Germany,0,0,409,12,87
+merged,2016,Rio de Janeiro,GER,Germany,42,17,752,5,5
+merged,2016,Rio de Janeiro,GRE,Greece,6,3,150,26,39
+merged,2016,Rio de Janeiro,HUN,Hungary,15,8,500,10,18
+merged,2016,Rio de Janeiro,ITA,Italy,28,8,594,6,9
+merged,2016,Rio de Janeiro,JPN,Japan,41,12,435,11,7
+merged,2016,Rio de Janeiro,NED,Netherlands,19,8,291,16,12
+merged,2016,Rio de Janeiro,NOR,Norway,4,0,154,25,44
+merged,2016,Rio de Janeiro,POL,Poland,11,2,282,17,22
+merged,2016,Rio de Janeiro,ROU,Romania,4,1,303,14,44
+merged,2016,Rio de Janeiro,RUS,Russia (incl. USSR),56,19,1577,2,4
+merged,2016,Rio de Janeiro,SUI,Switzerland,7,3,202,22,36
+merged,2016,Rio de Janeiro,SWE,Sweden,11,2,509,8,22
+merged,2016,Rio de Janeiro,USA,United States,121,46,2535,1,1
+merged,2020,Tokyo,AUS,Australia,46,17,552,8,6
+merged,2020,Tokyo,AUT,Austria,7,1,106,34,33
+merged,2020,Tokyo,BEL,Belgium,7,3,165,24,33
+merged,2020,Tokyo,BOH,Bohemia,0,0,7,88,94
+merged,2020,Tokyo,CAN,Canada,24,7,327,13,11
+merged,2020,Tokyo,CHN,China,88,38,630,7,2
+merged,2020,Tokyo,CUB,Cuba,15,7,229,19,18
+merged,2020,Tokyo,DEN,Denmark,11,3,212,22,23
+merged,2020,Tokyo,FIN,Finland,2,0,307,15,66
+merged,2020,Tokyo,FRA,France,33,10,790,4,10
+merged,2020,Tokyo,FRG,West Germany,0,0,204,23,94
+merged,2020,Tokyo,GBR,Great Britain,65,22,948,3,4
+merged,2020,Tokyo,GDR,East Germany,0,0,409,12,94
+merged,2020,Tokyo,GER,Germany,37,10,789,5,8
+merged,2020,Tokyo,GRE,Greece,4,2,154,27,47
+merged,2020,Tokyo,HUN,Hungary,20,6,520,9,13
+merged,2020,Tokyo,ITA,Italy,40,10,634,6,7
+merged,2020,Tokyo,JPN,Japan,58,27,493,11,5
+merged,2020,Tokyo,NED,Netherlands,36,10,327,13,9
+merged,2020,Tokyo,NOR,Norway,8,4,162,26,29
+merged,2020,Tokyo,POL,Poland,14,4,296,17,19
+merged,2020,Tokyo,ROU,Romania,4,1,307,15,47
+merged,2020,Tokyo,RUS,Russia (incl. USSR),71,20,1648,2,3
+merged,2020,Tokyo,SUI,Switzerland,13,3,215,21,20
+merged,2020,Tokyo,SWE,Sweden,9,3,518,10,26
+merged,2020,Tokyo,USA,United States,113,39,2648,1,1
+merged,2024,Paris,AUS,Australia,52,18,604,8,5
+merged,2024,Paris,AUT,Austria,5,2,111,34,43
+merged,2024,Paris,BEL,Belgium,9,3,174,25,22
+merged,2024,Paris,BOH,Bohemia,0,0,7,91,93
+merged,2024,Paris,CAN,Canada,27,9,354,14,11
+merged,2024,Paris,CHN,China,91,40,721,6,2
+merged,2024,Paris,CUB,Cuba,9,2,238,19,22
+merged,2024,Paris,DEN,Denmark,9,2,221,22,22
+merged,2024,Paris,FIN,Finland,0,0,307,17,93
+merged,2024,Paris,FRA,France,64,16,854,4,3
+merged,2024,Paris,FRG,West Germany,0,0,204,23,93
+merged,2024,Paris,GBR,Great Britain,63,13,1011,3,4
+merged,2024,Paris,GDR,East Germany,0,0,409,12,93
+merged,2024,Paris,GER,Germany,31,11,820,5,10
+merged,2024,Paris,GRE,Greece,8,1,162,28,26
+merged,2024,Paris,HUN,Hungary,18,6,538,9,14
+merged,2024,Paris,ITA,Italy,36,12,670,7,7
+merged,2024,Paris,JPN,Japan,45,20,538,9,6
+merged,2024,Paris,NED,Netherlands,34,15,361,13,8
+merged,2024,Paris,NOR,Norway,8,4,170,26,26
+merged,2024,Paris,POL,Poland,10,1,306,18,21
+merged,2024,Paris,ROU,Romania,9,3,316,15,22
+merged,2024,Paris,RUS,Russia (incl. USSR),0,0,1648,2,93
+merged,2024,Paris,SUI,Switzerland,8,1,223,21,26
+merged,2024,Paris,SWE,Sweden,11,4,529,11,19
+merged,2024,Paris,USA,United States,122,39,2770,1,1

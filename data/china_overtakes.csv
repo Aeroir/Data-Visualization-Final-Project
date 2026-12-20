@@ -1,0 +1,29 @@
+year,passed_noc,passed_country,china_cumulative,other_cumulative,in_chart
+1988,ARG,Argentina,60,46,False
+1988,CUB,Cuba,60,53,True
+1988,MEX,Mexico,60,40,False
+1988,NZL,New Zealand,60,53,False
+1988,RSA,South Africa,60,51,False
+1988,TUR,Turkey,60,47,False
+1992,AUT,Austria,113,82,True
+1992,GRE,Greece,113,101,True
+1992,KOR,South Korea,113,98,False
+1992,YUG,Yugoslavia,113,83,False
+1996,BEL,Belgium,163,139,True
+1996,DEN,Denmark,163,156,True
+1996,NOR,Norway,163,121,True
+1996,TCH,Czechoslovakia,163,143,False
+2000,BUL,Bulgaria,221,195,False
+2000,FRG,West Germany,221,204,True
+2000,NED,Netherlands,221,214,True
+2000,SUI,Switzerland,221,179,True
+2004,CAN,Canada,284,244,True
+2004,POL,Poland,284,251,True
+2004,ROU,Romania,284,282,True
+2008,FIN,Finland,384,301,True
+2008,JPN,Japan,384,356,True
+2012,GDR,East Germany,472,409,True
+2016,AUS,Australia,542,506,True
+2016,HUN,Hungary,542,500,True
+2016,SWE,Sweden,542,509,True
+2024,ITA,Italy,721,670,True
