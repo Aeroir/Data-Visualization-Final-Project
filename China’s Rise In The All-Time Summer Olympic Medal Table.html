@@ -1,0 +1,377 @@
+<!doctype html>
+<notebook theme="air">
+  <title>China’s Rise In The All-Time Summer Olympic Medal Table</title>
+  <script id="417" type="text/x-tsx" pinned="">
+    md`# China's Rise In The All-Time Summer Olympic Medal Table
+
+    China Won Its First Summer Games Medals In 1984, When It Ranked 34th In All-Time Medals. By 2024, It Was 6th. Press Play And Watch Who China Passes, And When Exactly.
+
+    **Controls:** play/pause and the year slider are below. Switch between teams "merged" (USSR, Unified Team and ROC counted as Russia) and "as competed", or between cumulative medals and medals won at each Games.
+
+    *Data Title: Summer Olympics Medals (1896-2024)
+    URL: https://www.kaggle.com/datasets/stefanydeoliveira/summer-olympics-medals-1896-2024
+    License: CC BY-NC-SA 4.0.
+    Processed with the Python script in this repo (team medals counted once per event).*
+    *Built on [Bar Chart Race](https://observablehq.com/@d3/bar-chart-race) by Mike Bostock (ISC license, copyright 2019-2023 Observable, Inc.), with the scrubber version from [Bar Chart Race with Scrubber](https://observablehq.com/@mbostock/bar-chart-race-with-scrubber).*`
+  </script>
+  <script id="422" type="text/x-tsx" pinned="">
+    const lineage = view(Inputs.radio(
+      new Map([["Merge USSR + Russia", "merged"], ["As competed", "as_competed"]]),
+      {label: "Teams", value: "merged"}
+    ));
+  </script>
+  <script id="423" type="text/x-tsx" pinned="">
+    const metric = view(Inputs.radio(
+      new Map([["Cumulative medals", "cumulative"], ["Medals at each Games", "medals_this_games"]]),
+      {label: "Show", value: "cumulative"}
+    ));
+  </script>
+  <script id="424" type="text/x-tsx" pinned="">
+    const keyframe = view(scrubber(keyframes, {
+      delay: duration,
+      format: ([date]) => formatDate(date)
+    }));
+  </script>
+  <script id="426" type="text/x-tsx" pinned="">
+    chart
+  </script>
+  <script id="427" type="text/x-tsx" pinned="">
+    chart.update(keyframe);
+  </script>
+  <script id="428" type="text/x-tsx" pinned="">
+    function scrubber(values, {delay = 250, format = d => d} = {}) {
+      const form = html`<form style="font: 13px var(--sans-serif); display: flex; align-items: center; gap: 0.7em; max-width: 720px;">
+        <button type="button" style="width: 4.5em;">Play</button>
+        <input type="range" min="0" max=${values.length - 1} step="1" value="0" style="flex: 1;">
+        <output style="min-width: 3.5em; text-align: right; font-variant-numeric: tabular-nums;"></output>
+      </form>`;
+      const button = form.querySelector("button");
+      const slider = form.querySelector("input");
+      const readout = form.querySelector("output");
+      let timer = null;
+      const frame = () => slider.valueAsNumber;
+      const fire = () => slider.dispatchEvent(new Event("input", {bubbles: true}));
+      function show() { form.value = values[frame()]; readout.value = format(form.value); }
+      function stop() { if (timer) clearInterval(timer); timer = null; button.textContent = "Play"; }
+      function step() {
+        if (frame() >= values.length - 1) return stop();
+        slider.valueAsNumber = frame() + 1;
+        fire();
+      }
+      function play() {
+        if (frame() >= values.length - 1) { slider.valueAsNumber = 0; fire(); }   // restart from the beginning
+        button.textContent = "Pause";
+        timer = setInterval(step, delay);
+      }
+      button.onclick = () => (timer ? stop() : play());
+      slider.oninput = event => { if (event.isTrusted) stop(); show(); };        // dragging the slider pauses playback
+      invalidation.then(stop);
+      show();
+      return form;
+    }
+  </script>
+  <script id="429" type="text/x-tsx" pinned="">
+    const raw = FileAttachment("cumulative_medals.csv").csv({typed: true});
+  </script>
+  <script id="430" type="text/x-tsx" pinned="">
+    const data = raw
+      .filter(d => d.lineage === lineage)
+      .map(d => ({
+        date: new Date(Date.UTC(d.year, 0, 1)),
+        name: d.country,
+        value: d[metric],
+        noc: d.noc
+      }));
+  </script>
+  <script id="431" type="text/x-tsx" pinned="">
+    const pinnedRank = new Map(
+      raw.filter(d => d.lineage === lineage && d.country === pinned && d[metric] > 0)
+         .map(d => [d.year, metric === "cumulative" ? d.rank : d.rank_this_games])
+    );
+  </script>
+  <script id="433" type="text/x-tsx" pinned="">
+    const pinned = "China";
+  </script>
+  <script id="434" type="text/x-tsx" pinned="">
+    const n = 13;
+  </script>
+  <script id="435" type="text/x-tsx" pinned="">
+    const k = 5;
+  </script>
+  <script id="436" type="text/x-tsx" pinned="">
+    const duration = 250;
+  </script>
+  <script id="437" type="text/x-tsx" pinned="">
+    const barSize = 40;
+  </script>
+  <script id="438" type="text/x-tsx" pinned="">
+    const margin = {top: 16, right: 6, bottom: 6, left: 0};
+  </script>
+  <script id="439" type="text/x-tsx" pinned="">
+    const height = margin.top + barSize * n + margin.bottom;
+  </script>
+  <script id="440" type="text/x-tsx" pinned="">
+    const names = new Set(data.map(d => d.name));
+  </script>
+  <script id="441" type="text/x-tsx" pinned="">
+    const datevalues = Array.from(d3.rollup(data, ([d]) => d.value, d => +d.date, d => d.name))
+      .map(([date, data]) => [new Date(date), data])
+      .sort(([a], [b]) => d3.ascending(a, b));
+  </script>
+  <script id="442" type="text/x-tsx" pinned="">
+    function rank(value) {
+      const data = Array.from(names, name => ({name, value: value(name)}));
+      data.sort((a, b) => d3.descending(a.value, b.value));
+      const top = n - 1;                    // slots open to everyone; the last slot is held for the pinned country
+      const outside = data.findIndex(d => d.name === pinned) >= top;
+      const limit = outside ? top : n;      // how many non-pinned bars fit on screen
+      let r = 0;
+      for (const d of data) {
+        if (d.name === pinned && outside) d.rank = top;
+        else d.rank = r++ < limit ? r - 1 : n;   // rank n = off-screen slot, used for enter/exit
+      }
+      return data;
+    }
+  </script>
+  <script id="443" type="text/x-tsx" pinned="">
+    const keyframes = (() => {
+      const keyframes = [];
+      let ka, a, kb, b;
+      for ([[ka, a], [kb, b]] of d3.pairs(datevalues)) {
+        for (let i = 0; i < k; ++i) {
+          const t = i / k;
+          keyframes.push([
+            new Date(ka * (1 - t) + kb * t),
+            rank(name => (a.get(name) || 0) * (1 - t) + (b.get(name) || 0) * t)
+          ]);
+        }
+      }
+      keyframes.push([new Date(kb), rank(name => b.get(name) || 0)]);
+      return keyframes;
+    })();
+  </script>
+  <script id="444" type="text/x-tsx" pinned="">
+    const nameframes = d3.groups(keyframes.flatMap(([, data]) => data), d => d.name);
+  </script>
+  <script id="445" type="text/x-tsx" pinned="">
+    const prev = new Map(nameframes.flatMap(([, data]) => d3.pairs(data, (a, b) => [b, a])));
+  </script>
+  <script id="446" type="text/x-tsx" pinned="">
+    const next = new Map(nameframes.flatMap(([, data]) => d3.pairs(data)));
+  </script>
+  <script id="447" type="text/x-tsx" pinned="">
+    const formatNumber = d3.format(",d");
+  </script>
+  <script id="448" type="text/x-tsx" pinned="">
+    const gamesYears = Array.from(new Set(data.map(d => d.date.getUTCFullYear()))).sort(d3.ascending);
+  </script>
+  <script id="449" type="text/x-tsx" pinned="">
+    const formatDate = date => {
+      const y = date.getUTCFullYear() + date.getUTCMonth() / 12;
+      return gamesYears[Math.max(0, d3.bisectRight(gamesYears, y) - 1)];
+    };
+  </script>
+  <script id="450" type="text/x-tsx" pinned="">
+    const color = d => d.name === pinned ? "#d62728" : "#8896a5";
+  </script>
+  <script id="451" type="text/x-tsx" pinned="">
+    const x = d3.scaleLinear([0, 1], [margin.left, width - margin.right]);
+  </script>
+  <script id="452" type="text/x-tsx" pinned="">
+    const y = d3.scaleBand()
+        .domain(d3.range(n + 1))
+        .rangeRound([margin.top, margin.top + barSize * (n + 1 + 0.1)])
+        .padding(0.1);
+  </script>
+  <script id="453" type="text/x-tsx" pinned="">
+    const shown = d => d.rank < n && (d.value > 0 || d.name === pinned);
+  </script>
+  <script id="454" type="text/x-tsx" pinned="">
+    function bars(svg) {
+      let bar = svg.append("g").selectAll("rect");
+
+      return ([date, data], transition) => bar = bar
+        .data(data.filter(shown), d => d.name)
+        .join(
+          enter => enter.append("rect")
+            .attr("fill", color)
+            .attr("fill-opacity", d => d.name === pinned ? 0.95 : 0.6)
+            .attr("height", y.bandwidth())
+            .attr("x", x(0))
+            .attr("y", d => y((prev.get(d) || d).rank))
+            .attr("width", d => x((prev.get(d) || d).value) - x(0)),
+          update => update,
+          exit => exit.transition(transition).remove()
+            .attr("y", d => y((next.get(d) || d).rank))
+            .attr("width", d => x((next.get(d) || d).value) - x(0))
+        )
+        .call(bar => bar.transition(transition)
+          .attr("y", d => y(d.rank))
+          .attr("width", d => x(d.value) - x(0)));
+    }
+  </script>
+  <script id="455" type="text/x-tsx" pinned="">
+    function labels(svg) {
+      let label = svg.append("g")
+          .style("font", "bold 12px var(--sans-serif)")
+          .style("font-variant-numeric", "tabular-nums")
+          .attr("text-anchor", "end")
+        .selectAll("text");
+
+      return ([date, data], transition) => label = label
+        .data(data.filter(shown), d => d.name)
+        .join(
+          enter => enter.append("text")
+            .attr("transform", d => `translate(${x((prev.get(d) || d).value)},${y((prev.get(d) || d).rank)})`)
+            .attr("y", y.bandwidth() / 2)
+            .attr("x", d => d.name === pinned ? 6 : -6)
+            .attr("dy", "-0.25em")
+            // the pinned country's label sits to the RIGHT of its bar, in red, so a tiny bar never clips it
+            .attr("text-anchor", d => d.name === pinned ? "start" : "end")
+            .style("fill", d => d.name === pinned ? "#d62728" : null)
+            .text(d => d.name)
+            .call(text => text.append("tspan")
+              .attr("fill-opacity", 0.7)
+              .attr("font-weight", "normal")
+              .attr("x", d => d.name === pinned ? 6 : -6)
+              .attr("dy", "1.15em")),
+          update => update,
+          exit => exit.transition(transition).remove()
+            .attr("transform", d => `translate(${x((next.get(d) || d).value)},${y((next.get(d) || d).rank)})`)
+            .call(g => g.select("tspan")
+                        .textTween((d) => d3.interpolateRound(d.value, (next.get(d) || d).value)))
+        )
+        .call(bar => bar.transition(transition)
+          .attr("transform", d => `translate(${x(d.value)},${y(d.rank)})`)
+          .call(g => g.select("tspan")
+                      .textTween((d) => (t) => formatNumber(
+                        d3.interpolateNumber((prev.get(d) || d).value, d.value)(t)
+                      ))));
+    }
+  </script>
+  <script id="456" type="text/x-tsx" pinned="">
+    function axis(svg) {
+      const g = svg.append("g")
+          .attr("transform", `translate(0,${margin.top})`);
+
+      const axis = d3.axisTop(x)
+          .ticks(width / 160)
+          .tickSizeOuter(0)
+          .tickSizeInner(-barSize * (n + y.padding()));
+
+      return (_, transition) => {
+        g.transition(transition).call(axis);
+        g.select(".tick:first-of-type text").remove();
+        g.selectAll(".tick:not(:first-of-type) line").attr("stroke", "white");
+        g.select(".domain").remove();
+      };
+    }
+  </script>
+  <script id="457" type="text/x-tsx" pinned="">
+    const rankText = date => {
+      const r = pinnedRank.get(formatDate(date));
+      return r ? `${pinned}: #${r} ${metric === "cumulative" ? "all-time" : "at this Games"}` : "";
+    };
+  </script>
+  <script id="458" type="text/x-tsx" pinned="">
+    function ticker(svg) {
+      const yearText = svg.append("text")
+          .style("font", `bold ${barSize}px var(--sans-serif)`)
+          .style("font-variant-numeric", "tabular-nums")
+          .attr("text-anchor", "end")
+          .attr("x", width - 6)
+          .attr("y", margin.top + barSize * (n - 0.45))
+          .attr("dy", "0.32em")
+          .text(formatDate(keyframes[0][0]));
+
+      const note = svg.append("text")
+          .style("font", "600 16px var(--sans-serif)")
+          .attr("text-anchor", "end")
+          .attr("fill", "#d62728")
+          .attr("x", width - 6)
+          .attr("y", margin.top + barSize * (n - 0.45) - barSize * 0.9)
+          .text(rankText(keyframes[0][0]));
+
+      return ([date], transition) => {
+        transition.end().then(() => {
+          yearText.text(formatDate(date));
+          note.text(rankText(date));
+        }, () => {});   // ignore interrupted transitions (e.g. when the slider is dragged)
+      };
+    }
+  </script>
+  <script id="459" type="text/x-tsx" pinned="">
+    const chart = (() => {
+      const svg = d3.create("svg")
+          .attr("viewBox", [0, 0, width, height]);
+
+      const updateBars = bars(svg);
+      const updateAxis = axis(svg);
+      const updateLabels = labels(svg);
+      const updateTicker = ticker(svg);
+
+      invalidation.then(() => svg.interrupt());
+
+      return Object.assign(svg.node(), {
+        update(keyframe) {
+          const transition = svg.transition()
+              .duration(duration)
+              .ease(d3.easeLinear);
+
+          // Rescale the axis to the largest bar in this frame.
+          x.domain([0, Math.max(1, keyframe[1][0].value)]);
+
+          updateAxis(keyframe, transition);
+          updateBars(keyframe, transition);
+          updateLabels(keyframe, transition);
+          updateTicker(keyframe, transition);
+        }
+      });
+    })();
+  </script>
+  <script id="297" type="application/vnd.observable.javascript">
+    html`<style>
+    text{
+      font-size: 16px;
+      font-family: Open Sans, sans-serif;
+    }
+    text.title{
+      font-size: 24px;
+      font-weight: 500;
+    }
+    text.subTitle{
+      font-weight: 500;
+      fill: #777777;
+    }
+    text.caption{
+      font-weight: 400;
+      font-size: 14px;
+      fill: #777777;
+    }
+    text.label{
+      font-weight: 600;
+    }
+    text.yearText{
+      font-size: 64px;
+      font-weight: 700;
+      opacity: 0.25;
+    }
+    .tick text {
+      fill: #777777;
+    }
+    .xAxis .tick:nth-child(2) text {
+      text-anchor: start;
+    }
+    .tick line {
+      shape-rendering: CrispEdges;
+      stroke: #dddddd;
+    }
+    .tick line.origin{
+      stroke: #aaaaaa;
+    }
+    path.domain{
+      display: none;
+    }
+    </style>`
+  </script>
+</notebook>
