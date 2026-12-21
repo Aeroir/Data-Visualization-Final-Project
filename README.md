@@ -8,4 +8,4 @@ Project Report: https://docs.google.com/document/d/1yv-xa5YYVjrDMmvoMnAmtJ2JHS6u
 
 Observable Notebook Link: https://observablehq.com/@aeroir/chinas-rise-in-the-all-time-summer-olympic-medal-table
 
-Video Presentation: 
+Video Presentation: https://youtu.be/c-C-stkDIzE
