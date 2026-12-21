@@ -1,0 +1,7 @@
+Team Of 1: Francisco Rodriguez
+Title: The Rise of China At The Biggest Sporting Event In The World
+Insight: To showcase the climb of China's dominance at the Olympics after many decades of being at the bottom in medals won.
+
+Observable Notebook Link:
+
+Video Presentation: 
